@@ -54,6 +54,7 @@ The base map is © [OpenStreetMap](https://www.openstreetmap.org/copyright) cont
 - A building permit is issued after the decisions are made. It tells you what is about to be built, not what you can still object to.
 - Council's voting records leave out anything adopted on consent or by blanket motion. Some approvals never appear.
 - Since 2024, provincial law bars public hearings for most housing rezonings that fit the official plan. Those go to a regular meeting, and show up here only after the vote.
+- Only the last two years are kept. A council item with older votes shows the recent ones here and all of them on the city's page.
 - A council item is placed on the map at the first address in its agenda title. Titles without a civic address are skipped (26 vote rows on the day I checked).
 - Storeys and unit counts are shown only when the city's description states one unambiguous number. Otherwise they are left out.
 - 14 of 9,140 permit rows lacked a required field and were skipped. 58 records have no usable location. They are left off the map and out of the nearby lists, and appear only in the city-wide feed.

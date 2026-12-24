@@ -85,7 +85,7 @@ test("finds an address with the keyboard alone and lists what is near it", async
   await expect(first).toContainText("Permit issued for a new building.");
   await expect(first).toContainText("There is no comment period on an issued permit.");
   const link = first.getByRole("link", { name: "The city's record on the Open Data Portal" });
-  await expect(link).toHaveAttribute("href", /^https:\/\/opendata\.vancouver\.ca\/explore\/dataset\/issued-building-permits\//);
+  await expect(link).toHaveAttribute("href", /^https:\/\/opendata\.vancouver\.ca\/explore\/assets\/issued-building-permits\/view\/\?search=BP-/);
   await expect(link).toHaveAttribute("rel", "noopener noreferrer");
   // The place is in the fragment, which is not sent to any server.
   expect(new URL(page.url()).hash).toContain("p=49.");

@@ -202,7 +202,8 @@ export function unitsOf(excerpt: string | null): number | null {
 }
 
 export function permitUrl(permitNumber: string): string {
-  return `${PORTAL}/explore/dataset/issued-building-permits/table/?q=${encodeURIComponent(`"${permitNumber}"`)}`;
+  // The portal's table view, searched for the permit number. It lists that permit and any other that mentions it.
+  return `${PORTAL}/explore/assets/issued-building-permits/view/?search=${encodeURIComponent(permitNumber)}`;
 }
 
 export function normalisePermits(rows: Row[], areas: Area[], from: string): { records: PermitRecord[]; skipped: Skipped } {
@@ -308,8 +309,8 @@ function stageOf(votes: CouncilVote[]): { stage: CouncilStage; stageDate: string
 }
 
 export function councilUrl(addressText: string): string {
-  const params = new URLSearchParams({ q: `"${addressText}"`, sort: "-vote_date" });
-  return `${PORTAL}/explore/dataset/council-voting-records/table/?${params.toString()}`;
+  const params = new URLSearchParams({ search: `"${addressText}"`, sort: "-vote_date" });
+  return `${PORTAL}/explore/assets/council-voting-records/view/?${params.toString()}`;
 }
 
 export function normaliseVotes(
@@ -456,7 +457,8 @@ export function normaliseHousing(rows: Row[], areas: Area[], today: string): { r
       seen: today,
       // The dataset carries a link to a vancouver.ca project page for some projects. The portal's
       // row is linked instead: it shows that link, and vancouver.ca asks not to be deep-linked en masse.
-      url: `${PORTAL}/explore/dataset/non-market-housing/table/?q=${encodeURIComponent(`"${text(row.address) ?? name}"`)}`,
+      // Its search does not find "625-777 Pacific St" as written, and does find the words.
+      url: `${PORTAL}/explore/assets/non-market-housing/view/?search=${encodeURIComponent((text(row.address) ?? name).replace(/[^\p{L}\p{N}]+/gu, " ").trim())}`,
       status,
       units: units > 0 ? units : null,
       operator: text(row.operator),

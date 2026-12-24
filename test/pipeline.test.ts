@@ -33,7 +33,7 @@ describe("a run over the recorded responses", () => {
     const kinds = new Set(data.records.map((record) => record.kind));
     expect(kinds).toEqual(new Set(["permit", "council", "housing"]));
     for (const record of data.records) {
-      expect(record.url, record.id).toMatch(/^https:\/\/opendata\.vancouver\.ca\/explore\/dataset\//);
+      expect(record.url, record.id).toMatch(/^https:\/\/opendata\.vancouver\.ca\/explore\/assets\/[a-z-]+\/view\/\?search=[^&]+/);
       expect(record.title.length, record.id).toBeGreaterThan(3);
     }
   });
@@ -89,7 +89,7 @@ describe("a run over the recorded responses", () => {
       units: null,
     });
     expect(permit.excerpt).toMatch(/^To construct a 2 storey duplex/);
-    expect(permit.url).toBe("https://opendata.vancouver.ca/explore/dataset/issued-building-permits/table/?q=%22DB-2026-02796%22");
+    expect(permit.url).toBe("https://opendata.vancouver.ca/explore/assets/issued-building-permits/view/?search=DB-2026-02796");
     expect(categoryOf(permit)).toBe("new");
   });
 
