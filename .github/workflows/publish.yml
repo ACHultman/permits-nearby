@@ -19,6 +19,10 @@ on:
         description: Fetch from the city's portal (otherwise only on the schedule)
         type: boolean
         default: true
+      rehearse_failure:
+        description: Make the pipeline fail on purpose, to rehearse the fallback and the issue
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["web/**", "src/core/**", "pipeline/**", "scripts/**", "package*.json", ".github/workflows/publish.yml"]
@@ -69,7 +73,7 @@ jobs:
         continue-on-error: true
         run: |
           set -o pipefail
-          node build/pipeline.mjs --out fresh ${{ steps.prev.outputs.found == 'true' && '--prev prev' || '' }} 2>&1 | tee pipeline.log
+          node build/pipeline.mjs --out fresh ${{ steps.prev.outputs.found == 'true' && '--prev prev' || '' }} ${{ inputs.rehearse_failure && '--fixtures no-such-directory' || '' }} 2>&1 | tee pipeline.log
 
       - name: Choose the data to publish
         id: result

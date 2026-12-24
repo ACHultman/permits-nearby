@@ -80,7 +80,7 @@ The app has no analytics, no cookies and no server of mine. GitHub Pages sees th
 5. Write compact JSON per local area, the address index (32 shards, about 10 kB each gzipped), the feeds, and `index.json` last.
 6. Build the site and deploy it to GitHub Pages. The browser reads these files and never calls the city's API.
 
-The last good data lives on the `data` branch. If a run fails, the site is redeployed with that data, one issue labelled `pipeline` is opened or updated, and the run ends red. The next good run closes the issue.
+The last good data lives on the `data` branch. If a run fails, the site is redeployed with that data, one issue labelled `pipeline` is opened or updated, and the run ends red. The next good run closes the issue. The workflow has a `rehearse_failure` switch that makes the pipeline fail on purpose, and I have run it: see issue #2.
 
 After each deploy, [`check-live.mjs`](scripts/check-live.mjs) fetches the deployed site and compares five of the newest permits with the portal, field by field.
 
