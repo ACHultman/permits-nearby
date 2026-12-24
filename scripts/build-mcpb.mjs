@@ -30,7 +30,9 @@ const stage = join(out, "bundle");
 const bundle = join(out, `${pkg.name}-${pkg.version}.mcpb`);
 
 run("npm", ["run", "build"]);
-rmSync(out, { recursive: true, force: true });
+// build/ also holds the pipeline bundle and the map tiles, so only the staging directory is cleared.
+rmSync(stage, { recursive: true, force: true });
+rmSync(bundle, { force: true });
 mkdirSync(stage, { recursive: true });
 cpSync(join(root, "dist"), join(stage, "dist"), { recursive: true });
 for (const file of ["LICENSE", "README.md", "package-lock.json"]) cpSync(join(root, file), join(stage, file));

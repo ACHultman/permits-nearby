@@ -6,7 +6,7 @@
  */
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
-import { isAbsolute, join, win32 } from "node:path";
+import { isAbsolute, join, win32, posix } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 import type { AddressSource, ShardFile, StreetsFile } from "./core/address.js";
@@ -35,7 +35,7 @@ export function defaultCacheDir(
   platform: NodeJS.Platform = process.platform,
   home: string = homedir(),
 ): string {
-  const path = platform === "win32" ? win32 : { isAbsolute, join };
+  const path = platform === "win32" ? win32 : posix;
   const explicit = env.PERMITS_NEARBY_CACHE_DIR;
   if (explicit !== undefined && explicit !== "") {
     // Client config files pass values through without a shell, so "~" arrives unexpanded.

@@ -128,6 +128,23 @@ test("filters by kind and period, and sorts", async ({ page }) => {
   await expect(page.locator("#status")).toContainText("within 250 m of");
 });
 
+test("filters council items by stage and leaves the other kinds alone", async ({ page }) => {
+  await open(page);
+  await search(page, "2267 W 7th Ave");
+  await page.getByLabel("Within").selectOption("2000");
+  await expect(page.locator("#status")).toContainText("within 2.0 km of");
+  const all = await count(page);
+  const council = page.locator("#results article.cat-council");
+  const councilBefore = await council.count();
+  expect(councilBefore).toBeGreaterThan(0);
+  await page.getByLabel("Council items at stage").selectOption("referred");
+  await expect.poll(() => count(page)).toBeLessThan(all);
+  expect(await count(page)).toBeGreaterThanOrEqual(all - councilBefore);
+  for (const text of await council.allTextContents()) expect(text).toMatch(/referred/i);
+  await page.getByLabel("Council items at stage").selectOption("any");
+  await expect.poll(() => count(page)).toBe(all);
+});
+
 test("keeps saved places in this browser, and forgets them when asked", async ({ page }) => {
   await open(page);
   await search(page);

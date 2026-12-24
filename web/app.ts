@@ -7,7 +7,7 @@ import { searchAddresses, type AddressMatch, type AddressSource, type ShardFile,
 import { daysBetween, formatDate, formatPacificDateTime, isRecent, pacificDate, relativeDays } from "../src/core/dates.js";
 import { bboxAround, bboxIntersects, distanceMetres, formatDistance, inCityBox } from "../src/core/geo.js";
 import { CITY_LINKS, GUIDANCE, GUIDANCE_CHECKED, facts, headline, say, voteLine } from "../src/core/summary.js";
-import { CATEGORIES, UNPLACED_SLUG, categoryOf, slugify, type AnyRecord, type AreaFile, type Category, type DataIndex } from "../src/core/types.js";
+import { CATEGORIES, UNPLACED_SLUG, categoryOf, slugify, type AnyRecord, type AreaFile, type Category, type CouncilStage, type DataIndex } from "../src/core/types.js";
 import type { MapHandle } from "./map.js";
 
 declare const __VERSION__: string;
@@ -110,6 +110,8 @@ const state = {
   radius: 500,
   categories: new Set<Category>(DEFAULT_CATEGORIES),
   period: 730,
+  /** Applies to council items only. Other kinds have no stages in the data. */
+  stage: "any" as "any" | CouncilStage,
   sort: "open" as Sort,
   found: [] as Found[],
   shown: PAGE,
@@ -342,7 +344,12 @@ function sortFound(list: Found[]): Found[] {
 
 function visible(): Found[] {
   const from = new Date(Date.parse(`${state.today}T00:00:00Z`) - state.period * 86_400_000).toISOString().slice(0, 10);
-  return sortFound(state.found.filter(({ record }) => state.categories.has(categoryOf(record)) && record.date >= from));
+  return sortFound(
+    state.found.filter(
+      ({ record }) =>
+        state.categories.has(categoryOf(record)) && record.date >= from && (state.stage === "any" || record.kind !== "council" || record.stage === state.stage),
+    ),
+  );
 }
 
 function renderResults(): void {
@@ -641,6 +648,12 @@ function setUpFilters(): void {
   const period = need<HTMLSelectElement>("period");
   period.addEventListener("change", () => {
     state.period = Number(period.value);
+    state.shown = PAGE;
+    renderResults();
+  });
+  const stage = need<HTMLSelectElement>("stage");
+  stage.addEventListener("change", () => {
+    state.stage = stage.value as typeof state.stage;
     state.shown = PAGE;
     renderResults();
   });
