@@ -1,0 +1,24 @@
+{
+ "dataset_id": "local-area-boundary",
+ "fields": [
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "geom",
+   "type": "geo_shape"
+  },
+  {
+   "name": "geo_point_2d",
+   "type": "geo_point_2d"
+  }
+ ],
+ "metas": {
+  "default": {
+   "title": "Local area boundary",
+   "license": "Open Government Licence - Vancouver",
+   "data_processed": "2023-06-24T12:22:11+00:00"
+  }
+ }
+}

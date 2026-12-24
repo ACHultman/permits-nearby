@@ -1,0 +1,92 @@
+{
+ "dataset_id": "issued-building-permits",
+ "fields": [
+  {
+   "name": "permitnumber",
+   "type": "text"
+  },
+  {
+   "name": "permitnumbercreateddate",
+   "type": "date"
+  },
+  {
+   "name": "issuedate",
+   "type": "date"
+  },
+  {
+   "name": "permitelapseddays",
+   "type": "int"
+  },
+  {
+   "name": "projectvalue",
+   "type": "double"
+  },
+  {
+   "name": "typeofwork",
+   "type": "text"
+  },
+  {
+   "name": "address",
+   "type": "text"
+  },
+  {
+   "name": "projectdescription",
+   "type": "text"
+  },
+  {
+   "name": "permitcategory",
+   "type": "text"
+  },
+  {
+   "name": "applicant",
+   "type": "text"
+  },
+  {
+   "name": "applicantaddress",
+   "type": "text"
+  },
+  {
+   "name": "propertyuse",
+   "type": "text"
+  },
+  {
+   "name": "specificusecategory",
+   "type": "text"
+  },
+  {
+   "name": "buildingcontractor",
+   "type": "text"
+  },
+  {
+   "name": "buildingcontractoraddress",
+   "type": "text"
+  },
+  {
+   "name": "issueyear",
+   "type": "text"
+  },
+  {
+   "name": "geolocalarea",
+   "type": "text"
+  },
+  {
+   "name": "geom",
+   "type": "geo_shape"
+  },
+  {
+   "name": "yearmonth",
+   "type": "text"
+  },
+  {
+   "name": "geo_point_2d",
+   "type": "geo_point_2d"
+  }
+ ],
+ "metas": {
+  "default": {
+   "title": "Issued building permits",
+   "license": "Open Government Licence - Vancouver",
+   "data_processed": "2026-12-24T14:51:01+00:00"
+  }
+ }
+}

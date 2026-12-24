@@ -1,0 +1,52 @@
+{
+ "dataset_id": "council-voting-records",
+ "fields": [
+  {
+   "name": "meeting_id",
+   "type": "int"
+  },
+  {
+   "name": "meeting_type",
+   "type": "text"
+  },
+  {
+   "name": "vote_date",
+   "type": "date"
+  },
+  {
+   "name": "vote_number",
+   "type": "text"
+  },
+  {
+   "name": "agenda_description",
+   "type": "text"
+  },
+  {
+   "name": "vote_start_date_time",
+   "type": "datetime"
+  },
+  {
+   "name": "council_member",
+   "type": "text"
+  },
+  {
+   "name": "vote",
+   "type": "text"
+  },
+  {
+   "name": "decision",
+   "type": "text"
+  },
+  {
+   "name": "vote_detail_id",
+   "type": "text"
+  }
+ ],
+ "metas": {
+  "default": {
+   "title": "Council voting records",
+   "license": "Open Government Licence - Vancouver",
+   "data_processed": "2026-12-22T14:48:53+00:00"
+  }
+ }
+}

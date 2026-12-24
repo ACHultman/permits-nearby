@@ -1,0 +1,182 @@
+name: Publish
+
+# Fetches the city's open data once a day, rebuilds the static data files and
+# deploys the site to GitHub Pages.
+#
+# The last good data lives on the `data` branch, as one commit that is
+# replaced on every successful run. When a run fails (the portal is down, a
+# field has gone missing, the numbers look wrong) nothing is replaced: the
+# site is redeployed with the last good data, one issue labelled
+# `pipeline` is opened or updated, and the run ends red. The next run that
+# succeeds closes the issue.
+on:
+  schedule:
+    # 14:17 UTC, early morning in Vancouver, and not on the hour.
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+    inputs:
+      refetch:
+        description: Fetch from the city's portal (otherwise only on the schedule)
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["web/**", "src/core/**", "pipeline/**", "scripts/**", "package*.json", ".github/workflows/publish.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write # the data branch
+      issues: write # the one pipeline issue
+    outputs:
+      pipeline: ${{ steps.result.outputs.pipeline }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: node scripts/build-pipeline.mjs
+
+      - name: Last good data
+        id: prev
+        run: |
+          if git fetch --depth 1 origin data 2>/dev/null; then
+            mkdir prev && git archive FETCH_HEAD | tar -x -C prev
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            echo "Last good data was built $(node -p "require('./prev/index.json').generated")."
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            echo "There is no data branch yet."
+          fi
+
+      - name: Fetch from the city's portal and build the data
+        id: pipeline
+        # A push that changes the page does not need the city's API again.
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refetch) || steps.prev.outputs.found != 'true'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          node build/pipeline.mjs --out fresh ${{ steps.prev.outputs.found == 'true' && '--prev prev' || '' }} 2>&1 | tee pipeline.log
+
+      - name: Choose the data to publish
+        id: result
+        run: |
+          case "${{ steps.pipeline.outcome }}" in
+            success) mv fresh data; echo "pipeline=success" >> "$GITHUB_OUTPUT" ;;
+            skipped) mv prev data; echo "pipeline=skipped" >> "$GITHUB_OUTPUT" ;;
+            *)
+              echo "pipeline=failure" >> "$GITHUB_OUTPUT"
+              if [ -f prev/index.json ]; then
+                mv prev data
+                echo "::warning::The pipeline failed. Publishing the last good data."
+              else
+                echo "::error::The pipeline failed and there is no earlier data to fall back on."
+                exit 1
+              fi ;;
+          esac
+
+      - name: Keep this run's data as the last good data
+        if: steps.result.outputs.pipeline == 'success'
+        run: |
+          cd data
+          git init -q -b data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Data built $(node -p "require('./index.json').generated")"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+          rm -rf .git
+
+      - name: Open or update the pipeline issue
+        if: steps.result.outputs.pipeline == 'failure' && always()
+        run: |
+          gh label create pipeline --description "The daily data run failed" --color B60205 2>/dev/null || true
+          {
+            echo "The daily data run failed, so the site is still showing the last good data."
+            echo
+            echo "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            echo
+            echo '```'
+            tail -n 25 pipeline.log 2>/dev/null | cut -c1-400
+            echo '```'
+            echo
+            echo "This issue is closed by the next run that succeeds."
+          } > body.md
+          number=$(gh issue list --label pipeline --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file body.md
+          else
+            gh issue create --title "The daily data run is failing" --label pipeline --body-file body.md
+          fi
+
+      - name: Close the pipeline issue
+        if: steps.result.outputs.pipeline == 'success'
+        run: |
+          for number in $(gh issue list --label pipeline --state open --json number --jq '.[].number'); do
+            gh issue close "$number" --comment "The run succeeded again: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          done
+
+      - name: Base map tiles, rebuilt once a month
+        id: tiles-key
+        run: echo "month=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v6
+        id: tiles-cache
+        with:
+          path: build/vancouver.pmtiles
+          key: tiles-v1-${{ steps.tiles-key.outputs.month }}
+          restore-keys: tiles-v1-
+      - name: Cut Vancouver out of the Protomaps build of OpenStreetMap
+        if: steps.tiles-cache.outputs.cache-hit != 'true'
+        # An older cached file, or no base map at all, is better than no site.
+        continue-on-error: true
+        run: scripts/tiles.sh build/vancouver.pmtiles.new && mv build/vancouver.pmtiles.new build/vancouver.pmtiles
+
+      - name: Build the site
+        run: node scripts/build-site.mjs --data data --tiles build/vancouver.pmtiles
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  verify:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: The deployed site serves what was built, and a sample of it matches the city's portal
+        run: node scripts/check-live.mjs --sample 5
+      - name: End red if the pipeline failed, now that the last good data is back up
+        if: needs.build.outputs.pipeline == 'failure'
+        run: |
+          echo "::error::The pipeline failed. The site was redeployed with the last good data. See the pipeline issue."
+          exit 1

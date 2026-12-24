@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Building permits issued and council rezoning votes near a Vancouver address, from the city's open data. Not a city service.">
+<title>Permits Nearby: Vancouver</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="alternate" type="application/atom+xml" title="Permits Nearby: all of Vancouver" href="data/feeds/all.xml">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#results-heading">Skip to results</a>
+<header class="top">
+  <h1>Permits Nearby</h1>
+  <p class="tagline">Building permits issued and council rezoning votes near a Vancouver address, from the city's open data.</p>
+  <p class="notice">Not a City of Vancouver service. The city's record is the source of truth and can be late, incomplete or wrong.</p>
+  <p id="freshness" class="freshness">Loading the data…</p>
+</header>
+
+<main id="main">
+  <noscript><p class="problem">This page needs JavaScript to search the data. The data itself is plain files: see the <a href="data/feeds/all.xml">city-wide feed</a>.</p></noscript>
+  <p id="problem" class="problem" role="alert" hidden></p>
+
+  <section aria-labelledby="place-heading" class="panel">
+    <h2 id="place-heading">Place</h2>
+    <form id="place-form" autocomplete="off">
+      <div class="field grow">
+        <label for="address">Address in Vancouver</label>
+        <div class="combo">
+          <input id="address" name="address" type="text" inputmode="text" maxlength="120" spellcheck="false" autocapitalize="off" autocomplete="off"
+            role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="address-options" aria-describedby="address-help"
+            placeholder="3536 W 22nd Ave">
+          <ul id="address-options" role="listbox" aria-label="Matching addresses" hidden></ul>
+        </div>
+        <p id="address-help" class="help">Looked up in a copy of the city's address file that came with this page. What you type is not sent anywhere.</p>
+      </div>
+      <div class="field">
+        <label for="radius">Within</label>
+        <select id="radius" name="radius">
+          <option value="250">250 m</option>
+          <option value="500" selected>500 m</option>
+          <option value="1000">1 km</option>
+          <option value="2000">2 km</option>
+        </select>
+      </div>
+      <button type="submit" class="primary">Search</button>
+    </form>
+    <p class="help">Or open the <a href="#map-heading">map</a> and set the place there. No location permission is asked for.</p>
+    <div id="saved" class="saved">
+      <h3 id="saved-heading">Saved places</h3>
+      <ul id="saved-list" aria-labelledby="saved-heading"></ul>
+      <p id="saved-empty" class="help">None yet. Saved places stay in this browser and nowhere else.</p>
+      <form id="save-form" hidden>
+        <label for="save-name">Name for this place</label>
+        <input id="save-name" type="text" maxlength="40" required>
+        <button type="submit">Save</button>
+      </form>
+    </div>
+  </section>
+
+  <section aria-labelledby="say-heading" class="panel say">
+    <h2 id="say-heading">Can I still comment?</h2>
+    <p>Mostly this page cannot tell you. The city does not publish applications under review, comment deadlines or hearing dates as open data. What the open data does show is when Council refers an item to a public hearing.</p>
+    <div id="pending"></div>
+    <details id="guidance">
+      <summary>Where the city lists what is open for comment</summary>
+      <div id="guidance-steps"></div>
+    </details>
+  </section>
+
+  <section aria-labelledby="filter-heading" class="panel">
+    <h2 id="filter-heading">Show</h2>
+    <form id="filter-form">
+      <fieldset>
+        <legend>Kinds of record</legend>
+        <div id="category-boxes" class="boxes"></div>
+      </fieldset>
+      <div class="row">
+        <div class="field">
+          <label for="period">Dated in the last</label>
+          <select id="period">
+            <option value="30">30 days</option>
+            <option value="90">90 days</option>
+            <option value="365">year</option>
+            <option value="730" selected>two years</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sort">Order</label>
+          <select id="sort">
+            <option value="open" selected>May still be open first</option>
+            <option value="newest">Newest first</option>
+            <option value="nearest">Nearest first</option>
+          </select>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <section aria-labelledby="map-heading" class="panel">
+    <h2 id="map-heading">Map</h2>
+    <p class="help" id="map-help">Everything on the map is also in the list below. The map is optional.</p>
+    <div class="row">
+      <button type="button" id="map-toggle" aria-expanded="false" aria-controls="map-wrap">Show the map</button>
+      <button type="button" id="map-pick" hidden>Use the centre of the map as the place</button>
+    </div>
+    <div id="map-wrap" hidden>
+      <div id="map" role="application" aria-label="Map of Vancouver. Arrow keys move it, plus and minus zoom. Records are listed below the map." aria-describedby="map-help" tabindex="0"></div>
+      <ul class="legend" id="legend" aria-label="Map legend"></ul>
+      <p id="map-status" class="help" role="status"></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="results-heading" class="results">
+    <h2 id="results-heading" tabindex="-1">Results</h2>
+    <p id="status" role="status" aria-live="polite">Enter an address to see what is on record near it.</p>
+    <div id="single"></div>
+    <ol id="results" class="cards"></ol>
+    <button type="button" id="more" hidden>Show more</button>
+    <p id="feed-line" class="help" hidden></p>
+  </section>
+
+  <section aria-labelledby="about-heading" class="panel about">
+    <h2 id="about-heading">About the data</h2>
+    <p>Every record here comes from the <a href="https://opendata.vancouver.ca/" rel="noopener noreferrer">City of Vancouver Open Data Portal</a>, fetched once a day. Each one links to the city's own record.</p>
+    <div class="table-wrap">
+      <table id="sources">
+        <caption>Sources and how fresh they are</caption>
+        <thead><tr><th scope="col">Dataset</th><th scope="col">Newest record</th><th scope="col">Portal last updated</th><th scope="col">Published here</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <h3>What is not here</h3>
+    <ul>
+      <li>Rezoning and development permit applications that are still under review. The city lists them on Shape Your City, which does not allow automated copying.</li>
+      <li>Comment deadlines, hearing dates and Council meeting dates.</li>
+      <li>Votes Council adopted on consent or by blanket motion. The city leaves those out of its voting records.</li>
+      <li>Permits before they are issued, and anything that happens to a permit after it is issued.</li>
+    </ul>
+    <h3>How to read it</h3>
+    <ul>
+      <li>The sentences on each record are assembled from the city's fields by fixed rules. No language model writes them. The quoted description is the city's own text, shortened.</li>
+      <li>Storeys and unit counts appear only when the city's description states a single number.</li>
+      <li>"New this week" means this page's daily run first saw the record in the last seven days, Pacific time.</li>
+      <li>A council item is placed at the first address in its agenda title. Votes often lag the meeting by a week or more.</li>
+      <li>Applicant, contractor and council member names are not downloaded. Paragraphs of a description that name people are left out.</li>
+    </ul>
+    <h3>Licences</h3>
+    <p>Contains information licensed under the <a href="https://opendata.vancouver.ca/pages/licence/" rel="noopener noreferrer">Open Government Licence – Vancouver</a>.</p>
+    <p>Base map © <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer">OpenStreetMap</a> contributors, as tiles from <a href="https://protomaps.com" rel="noopener noreferrer">Protomaps</a>, served from this site. Map labels use Noto Sans, under the SIL Open Font Licence.</p>
+    <p>The code is MIT licensed: <a href="https://github.com/ACHultman/permits-nearby" rel="noopener noreferrer">github.com/ACHultman/permits-nearby</a>. This page sets no cookies, loads nothing from any other site, and keeps no record of what you search.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Permits Nearby <span id="version"></span>. An independent project. Not affiliated with the City of Vancouver.</p>
+</footer>
+</body>
+</html>

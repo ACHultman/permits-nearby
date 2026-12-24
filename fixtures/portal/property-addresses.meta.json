@@ -1,0 +1,48 @@
+{
+ "dataset_id": "property-addresses",
+ "fields": [
+  {
+   "name": "civic_number",
+   "type": "text"
+  },
+  {
+   "name": "std_street",
+   "type": "text"
+  },
+  {
+   "name": "p_parcel_id",
+   "type": "text"
+  },
+  {
+   "name": "pcoord",
+   "type": "text"
+  },
+  {
+   "name": "site_id",
+   "type": "text"
+  },
+  {
+   "name": "note",
+   "type": "text"
+  },
+  {
+   "name": "geo_local_area",
+   "type": "text"
+  },
+  {
+   "name": "geom",
+   "type": "geo_shape"
+  },
+  {
+   "name": "geo_point_2d",
+   "type": "geo_point_2d"
+  }
+ ],
+ "metas": {
+  "default": {
+   "title": "Property addresses",
+   "license": "Open Government Licence - Vancouver",
+   "data_processed": "2026-12-21T13:34:54+00:00"
+  }
+ }
+}

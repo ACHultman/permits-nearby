@@ -1,0 +1,626 @@
+[
+ {
+  "meeting_id": 18535,
+  "meeting_type": "Council",
+  "vote_date": "2025-06-03T00:00:00+00:00",
+  "vote_number": "10736",
+  "agenda_description": "RR8. Rezoning: 859-883 East 33rd Avenue and 4895 St. Catherines Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18629,
+  "meeting_type": "Council",
+  "vote_date": "2025-02-04T00:00:00+00:00",
+  "vote_number": "10510",
+  "agenda_description": "RR11. CD-1 Rezoning: 282 West 49th Avenue (Langara Family YMCA)",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18635,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2025-02-25T00:00:00+00:00",
+  "vote_number": "10532",
+  "agenda_description": "1. CD-1 Rezoning: 282 West 49th Avenue (Langara Family YMCA)",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18653,
+  "meeting_type": "Council",
+  "vote_date": "2025-05-20T00:00:00+00:00",
+  "vote_number": "10702",
+  "agenda_description": "CD-1 Rezoning: 2267-2275 West 7th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18653,
+  "meeting_type": "Council",
+  "vote_date": "2025-05-20T00:00:00+00:00",
+  "vote_number": "10707",
+  "agenda_description": "CD-1 Rezoning: 469-483 East 10th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18661,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2025-06-17T00:00:00+00:00",
+  "vote_number": "10778",
+  "agenda_description": "2. CD-1 Rezoning: 469-483 East 10th Avenue",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18661,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2025-06-17T00:00:00+00:00",
+  "vote_number": "10779",
+  "agenda_description": "2. CD-1 Rezoning: 469-483 East 10th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18674,
+  "meeting_type": "Council",
+  "vote_date": "2025-09-16T00:00:00+00:00",
+  "vote_number": "10926",
+  "agenda_description": "Referral of RR12. CD-1 Rezoning: 441 East Pender Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18676,
+  "meeting_type": "Council",
+  "vote_date": "2025-10-07T00:00:00+00:00",
+  "vote_number": "10999",
+  "agenda_description": "RR3. CD-1 Rezoning: 441 East Pender Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18684,
+  "meeting_type": "Council",
+  "vote_date": "2025-11-04T00:00:00+00:00",
+  "vote_number": "11091",
+  "agenda_description": "RR8. CD-1 Rezoning: 1150 Barclay Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18693,
+  "meeting_type": "Council",
+  "vote_date": "2025-12-09T00:00:00+00:00",
+  "vote_number": "11196",
+  "agenda_description": "UB2.CD-1 Rezoning: 1150 Barclay Street - Amendment to the Amendment",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18693,
+  "meeting_type": "Council",
+  "vote_date": "2025-12-09T00:00:00+00:00",
+  "vote_number": "11197",
+  "agenda_description": "UB2.CD-1 Rezoning: 1150 Barclay Street - Amended Amendment",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18693,
+  "meeting_type": "Council",
+  "vote_date": "2025-12-09T00:00:00+00:00",
+  "vote_number": "11198",
+  "agenda_description": "UB2.CD-1 Rezoning: 1150 Barclay Street - Amended Motion",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18746,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2025-07-10T00:00:00+00:00",
+  "vote_number": "10858",
+  "agenda_description": "4. Rezoning: 859-883 East 33rd Avenue and 4895 St. Catherines Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18755,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2025-06-25T00:00:00+00:00",
+  "vote_number": "10813",
+  "agenda_description": "4. CD-1 Rezoning: 2267-2275 West 7th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18783,
+  "meeting_type": "Council",
+  "vote_date": "2026-01-20T00:00:00+00:00",
+  "vote_number": "11293",
+  "agenda_description": "RR8. CD-1 Rezoning: 1550 West 11th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18784,
+  "meeting_type": "Council",
+  "vote_date": "2026-02-03T00:00:00+00:00",
+  "vote_number": "11345",
+  "agenda_description": "RR12. CD-1 Rezoning: 2219-2285 Cambie Street - Adopted on Consent",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18784,
+  "meeting_type": "Council",
+  "vote_date": "2026-02-03T00:00:00+00:00",
+  "vote_number": "11347",
+  "agenda_description": "RR14. CD-1 Rezoning: 441 East Pender Street - Adopted on Consent",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18784,
+  "meeting_type": "Council",
+  "vote_date": "2026-02-03T00:00:00+00:00",
+  "vote_number": "11348",
+  "agenda_description": "RR15. CD-1 Amendment: CD-1 (566) East Fraser Lands Town Square Precinct: 3575 Sawmill Crescent and CD-1 (567) East Fraser Lands Waterfront Precinct: 8711 River District Crossing and 3522 East Kent Avenue South - Adopted on Conse",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18786,
+  "meeting_type": "Council",
+  "vote_date": "2026-03-10T00:00:00+00:00",
+  "vote_number": "11443",
+  "agenda_description": "2026 Community Services and Other Social Grants and One Cultural Grant - AMENDMENT",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18786,
+  "meeting_type": "Council",
+  "vote_date": "2026-03-10T00:00:00+00:00",
+  "vote_number": "11447",
+  "agenda_description": "Outstanding Council Motions Update - AMENDMENT",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18786,
+  "meeting_type": "Council",
+  "vote_date": "2026-03-10T00:00:00+00:00",
+  "vote_number": "11449",
+  "agenda_description": "Urgent Action to Save Car Free Days 2026 - AMENDMENT TO THE AMENDMENT",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18786,
+  "meeting_type": "Council",
+  "vote_date": "2026-03-10T00:00:00+00:00",
+  "vote_number": "11450",
+  "agenda_description": "Urgent Action to Save Car Free Days 2026 - AMENDED AMENDMENT",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18786,
+  "meeting_type": "Council",
+  "vote_date": "2026-03-10T00:00:00+00:00",
+  "vote_number": "11451",
+  "agenda_description": "Urgent Action to Save Car Free Days 2026 - FINAL MOTION AS AMENDED",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18786,
+  "meeting_type": "Council",
+  "vote_date": "2026-03-10T00:00:00+00:00",
+  "vote_number": "11454",
+  "agenda_description": "Proposed Vancouver Charter Amendment - Business Improvement Area (BIA) Renewal",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18786,
+  "meeting_type": "Council",
+  "vote_date": "2026-03-10T00:00:00+00:00",
+  "vote_number": "11457",
+  "agenda_description": "Amendments to Street Vending By-law to Support 2026 Granville Street Summer Patios",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18788,
+  "meeting_type": "Council",
+  "vote_date": "2026-04-14T00:00:00+00:00",
+  "vote_number": "11512",
+  "agenda_description": "R1. 2025 Homeless Count - Vancouver - Amendment",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18788,
+  "meeting_type": "Council",
+  "vote_date": "2026-04-14T00:00:00+00:00",
+  "vote_number": "11514",
+  "agenda_description": "R2. 2026 Cultural Grants (Balance of Operating, Cultural Spaces) - Amendment",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18788,
+  "meeting_type": "Council",
+  "vote_date": "2026-04-14T00:00:00+00:00",
+  "vote_number": "11516",
+  "agenda_description": "R6. Coastal Flood Management Policy - Amendment",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18788,
+  "meeting_type": "Council",
+  "vote_date": "2026-04-14T00:00:00+00:00",
+  "vote_number": "11519",
+  "agenda_description": "R10. Miscellaneous Amendments Concerning Various Housing Rezoning Conditions",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18788,
+  "meeting_type": "Council",
+  "vote_date": "2026-04-14T00:00:00+00:00",
+  "vote_number": "11522",
+  "agenda_description": "RR2. CD-1 Rezoning: 888 West 8th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18789,
+  "meeting_type": "Council",
+  "vote_date": "2026-05-05T00:00:00+00:00",
+  "vote_number": "11568",
+  "agenda_description": "R6. Development Approval Procedure By-law: Amendments to include Consultation Requirements for Inclusionary Zoning and Density Bonus Provisions",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18789,
+  "meeting_type": "Council",
+  "vote_date": "2026-05-05T00:00:00+00:00",
+  "vote_number": "11574",
+  "agenda_description": "R15. CD-1 Rezoning: 888 West 8th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18789,
+  "meeting_type": "Council",
+  "vote_date": "2026-05-05T00:00:00+00:00",
+  "vote_number": "11577",
+  "agenda_description": "NB2. Stopping the Proposed Overdose Prevention Site at 900 Helmcken - Amendment to the Amendment",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18789,
+  "meeting_type": "Council",
+  "vote_date": "2026-05-05T00:00:00+00:00",
+  "vote_number": "11578",
+  "agenda_description": "NB2. Stopping the Proposed Overdose Prevention Site at 900 Helmcken - Amendment",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18790,
+  "meeting_type": "Council",
+  "vote_date": "2026-05-19T00:00:00+00:00",
+  "vote_number": "11619",
+  "agenda_description": "Sign By-law Amendment - PNE Exhibition Park (2901 East Hastings Street)",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18790,
+  "meeting_type": "Council",
+  "vote_date": "2026-05-19T00:00:00+00:00",
+  "vote_number": "11621",
+  "agenda_description": "Amendments to the Street and Traffic By-law to Authorize Large-Format Electronic Advertising Signs on Streets",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18790,
+  "meeting_type": "Council",
+  "vote_date": "2026-05-19T00:00:00+00:00",
+  "vote_number": "11626",
+  "agenda_description": "CD-1 Rezoning: 1500-1580 West 3rd Avenue",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18790,
+  "meeting_type": "Council",
+  "vote_date": "2026-05-19T00:00:00+00:00",
+  "vote_number": "11627",
+  "agenda_description": "CD-1 Rezoning: 1500-1580 West 3rd Avenue - New Recommendation",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11675",
+  "agenda_description": "R1. Decision Re: Integrity Commissioner Investigation Report - Amendment",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11677",
+  "agenda_description": "R2. Buildings Seismic Risk Reduction Action Plan - Amendment 1",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11678",
+  "agenda_description": "R2. Buildings Seismic Risk Reduction Action Plan - Amendment 2",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11680",
+  "agenda_description": "R4. Sign By-law Amendment - 677 Davie Street (The Dance Theatre)",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11691",
+  "agenda_description": "RR1. Villages Planning Program - Villages Plan, City-initiated Rezoning and Vancouver Official Development Plan Amendments",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11692",
+  "agenda_description": "RR2. Vancouver Official Development Plan and Regional Context Statement Amendments for Former Molson Brewery Site",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11693",
+  "agenda_description": "RR3. Vancouver ODP Amendment and CD-1 Rezoning: 6333-6369 Yukon Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11694",
+  "agenda_description": "RR4. CD-1(59) Text Amendment: Vancouver General Hospital",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11696",
+  "agenda_description": "RR6. Vancouver ODP Amendment and CD-1 Rezoning: 2396-2400 Kingsway and 2441-2493 East 33rd Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11697",
+  "agenda_description": "RR7. Vancouver ODP Amendment and CD-1 (285) Amendment: 940-950 West 41st Avenue (Jewish Community Centre)",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11698",
+  "agenda_description": "RR8. Vancouver ODP Amendment and CD-1 Rezoning: 809 West 41st Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11699",
+  "agenda_description": "RR9. CD-1 Rezoning: 75 East 8th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18791,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-02T00:00:00+00:00",
+  "vote_number": "11701",
+  "agenda_description": "RR11. CD-1 Rezoning: 1905 Ogden Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18792,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-14T00:00:00+00:00",
+  "vote_number": "11765",
+  "agenda_description": "Changes to the 2026 Council Meetings Schedule - Amendment to Add K",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18792,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-14T00:00:00+00:00",
+  "vote_number": "11766",
+  "agenda_description": "Changes to the 2026 Council Meetings Schedule - Final Motion as Amended",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18792,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-14T00:00:00+00:00",
+  "vote_number": "11768",
+  "agenda_description": "Vancouver General Hospital (VGH) Campus â€“ Broadway Plan Policy Update - Amendment Add FURTHER THAT",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18792,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-14T00:00:00+00:00",
+  "vote_number": "11769",
+  "agenda_description": "Vancouver General Hospital (VGH) Campus â€“ Broadway Plan Policy Update - Final Motion as Amended",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18793,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-28T00:00:00+00:00",
+  "vote_number": "11884",
+  "agenda_description": "UB2. Renewed Renters' Office for Vancouver Residents - Amendment to the Amendment",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18793,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-28T00:00:00+00:00",
+  "vote_number": "11885",
+  "agenda_description": "UB2. Renewed Renters' Office for Vancouver Residents - Amendment",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18793,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-28T00:00:00+00:00",
+  "vote_number": "11887",
+  "agenda_description": "UB3. Villages Planning Program - Villages Plan, City-initiated Rezoning and Vancouver Official Development Plan Amendments - Amendment to the Amendment 1",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18793,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-28T00:00:00+00:00",
+  "vote_number": "11896",
+  "agenda_description": "UB4. CD-1 Rezoning: 75 East 8th Avenue - Amendment (First Clause)",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18793,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-28T00:00:00+00:00",
+  "vote_number": "11897",
+  "agenda_description": "UB4. CD-1 Rezoning: 75 East 8th Avenue - Amendment (Clause 2)",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18793,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-28T00:00:00+00:00",
+  "vote_number": "11898",
+  "agenda_description": "UB4. CD-1 Rezoning: 75 East 8th Avenue",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18793,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-28T00:00:00+00:00",
+  "vote_number": "11912",
+  "agenda_description": "15. CD-1 Rezonings: (i) 1795 West Broadway (ii) 1368-1398 West Broadway",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18797,
+  "meeting_type": "Council",
+  "vote_date": "2026-12-15T00:00:00+00:00",
+  "vote_number": "12088",
+  "agenda_description": "RR1. Miscellaneous Amendments Concerning CD-1 (475) By-law No. 9763 for 26 Southwest Marine Drive",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18802,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2026-02-24T00:00:00+00:00",
+  "vote_number": "11414",
+  "agenda_description": "2. CD-1 Amendment: CD-1 (566) East Fraser Lands Town Square Precinct: 3575 Sawmill Crescent and CD-1 (567) East Fraser Lands Waterfront Precinct: 8711",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18803,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2026-02-26T00:00:00+00:00",
+  "vote_number": "11428",
+  "agenda_description": "Item 1.\\tCD-1 Rezoning: 441 East Pender Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18804,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2026-03-05T00:00:00+00:00",
+  "vote_number": "11438",
+  "agenda_description": "4.\\tCD-1 Rezoning: 2219-2285 Cambie Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18871,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2026-02-05T00:00:00+00:00",
+  "vote_number": "11379",
+  "agenda_description": "4. CD-1 Rezoning: 1550 West 11th Avenue",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18904,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2026-07-23T00:00:00+00:00",
+  "vote_number": "11874",
+  "agenda_description": "Item 1. Vancouver ODP Amendment 6333 Yukon Street and CD-1 Rezoning: 6333-6369 Yukon Street",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18906,
+  "meeting_type": "Council",
+  "vote_date": "2026-06-09T00:00:00+00:00",
+  "vote_number": "11746",
+  "agenda_description": "R25. CD-1 Rezoning: 1500-1580 West 3rd Avenue",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18912,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-16T00:00:00+00:00",
+  "vote_number": "11815",
+  "agenda_description": "Revision of Approval in Principle â€“ CD-1 Rezoning: 282 West 49th Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18921,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2026-07-28T00:00:00+00:00",
+  "vote_number": "11920",
+  "agenda_description": "Item 4. CD-1 Rezoning: 1905 Ogden Avenue",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18922,
+  "meeting_type": "Public Hearing",
+  "vote_date": "2026-07-27T00:00:00+00:00",
+  "vote_number": "11880",
+  "agenda_description": "Item 1. Vancouver ODP Amendment 6333 Yukon Street and CD-1 Rezoning: 6333-6369 Yukon Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18923,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-29T00:00:00+00:00",
+  "vote_number": "11922",
+  "agenda_description": "12. CD-1 Rezoning: 5229-5249 Ash Street",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18923,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-29T00:00:00+00:00",
+  "vote_number": "11928",
+  "agenda_description": "19. CD-1 Rezoning: 2345-2349 Main Street - Withdrawal Motion on the Main Motion",
+  "decision": "Lost"
+ },
+ {
+  "meeting_id": 18923,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-29T00:00:00+00:00",
+  "vote_number": "11929",
+  "agenda_description": "19. CD-1 Rezoning: 2345-2349 Main Street - Amendment",
+  "decision": "Carried"
+ },
+ {
+  "meeting_id": 18923,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-29T00:00:00+00:00",
+  "vote_number": "11930",
+  "agenda_description": "19. CD-1 Rezoning: 2345-2349 Main Street - Motion as Approved",
+  "decision": "Carried Unanimously"
+ },
+ {
+  "meeting_id": 18923,
+  "meeting_type": "Council",
+  "vote_date": "2026-07-29T00:00:00+00:00",
+  "vote_number": "11931",
+  "agenda_description": "21. CD-1 Rezoning: 5027-5053 Boundary Road",
+  "decision": "Carried Unanimously"
+ }
+]

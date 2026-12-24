@@ -1,0 +1,68 @@
+{
+  "name": "permits-nearby",
+  "version": "0.1.0",
+  "mcpName": "io.github.ACHultman/permits-nearby",
+  "description": "Building permits and council rezoning votes near a Vancouver address, from city open data.",
+  "license": "MIT",
+  "author": "Adam Hultman",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ACHultman/permits-nearby.git"
+  },
+  "homepage": "https://achultman.github.io/permits-nearby/",
+  "bugs": "https://github.com/ACHultman/permits-nearby/issues",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "vancouver",
+    "open-data",
+    "building-permits",
+    "civic-tech"
+  ],
+  "type": "module",
+  "bin": {
+    "permits-nearby": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke-packed.mjs",
+    "check": "npm run lint && npm run typecheck && npm test && npm run smoke",
+    "pedant": "npm run data:fixtures && PERMITS_NEARBY_DATA_URL=$PWD/build/data-fixtures npx -y --allow-git=root github:ACHultman/mcp-pedant#v0.2.0 --fail-on low --pass-env PERMITS_NEARBY_DATA_URL -- node dist/index.js",
+    "mcpb": "node scripts/build-mcpb.mjs",
+    "pipeline": "node scripts/build-pipeline.mjs && node build/pipeline.mjs",
+    "data:fixtures": "node scripts/build-pipeline.mjs && node build/pipeline.mjs --fixtures fixtures/portal --out build/data-fixtures --now 2026-12-24T20:00:00Z",
+    "site": "node scripts/build-site.mjs",
+    "site:fixtures": "npm run data:fixtures && node scripts/build-site.mjs --data build/data-fixtures --tiles build/vancouver.pmtiles",
+    "serve": "node scripts/serve.mjs",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@playwright/test": "^1.66.1",
+    "@protomaps/basemaps": "^5.7.2",
+    "@types/node": "^22.19.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "maplibre-gl": "^6.23.1",
+    "pmtiles": "^4.5.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  }
+}

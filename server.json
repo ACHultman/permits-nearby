@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ACHultman/permits-nearby",
+  "title": "Permits Nearby",
+  "description": "Building permits and council rezoning votes near a Vancouver address, from city open data.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/ACHultman/permits-nearby#install",
+  "repository": {
+    "url": "https://github.com/ACHultman/permits-nearby",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/ACHultman/permits-nearby/releases/download/v0.1.0/permits-nearby-0.1.0.mcpb",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

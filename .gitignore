@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+site
+test-results
+playwright-report
+*.tgz
+*.mcpb
+.DS_Store

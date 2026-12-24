@@ -1,0 +1,120 @@
+{
+ "dataset_id": "non-market-housing",
+ "fields": [
+  {
+   "name": "index_number",
+   "type": "int"
+  },
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "address",
+   "type": "text"
+  },
+  {
+   "name": "project_status",
+   "type": "text"
+  },
+  {
+   "name": "occupancy_year",
+   "type": "text"
+  },
+  {
+   "name": "operator",
+   "type": "text"
+  },
+  {
+   "name": "clientele_families",
+   "type": "int"
+  },
+  {
+   "name": "clientele_seniors",
+   "type": "int"
+  },
+  {
+   "name": "clientele_other",
+   "type": "int"
+  },
+  {
+   "name": "design_accessible_1br",
+   "type": "int"
+  },
+  {
+   "name": "design_accessible_2br",
+   "type": "int"
+  },
+  {
+   "name": "design_accessible_3br",
+   "type": "int"
+  },
+  {
+   "name": "design_accessible_4br",
+   "type": "int"
+  },
+  {
+   "name": "design_accessible_studio",
+   "type": "int"
+  },
+  {
+   "name": "design_accessible_room",
+   "type": "int"
+  },
+  {
+   "name": "design_adaptable_1br",
+   "type": "int"
+  },
+  {
+   "name": "design_adaptable_2br",
+   "type": "int"
+  },
+  {
+   "name": "design_adaptable_3br",
+   "type": "int"
+  },
+  {
+   "name": "design_adaptable_4br",
+   "type": "int"
+  },
+  {
+   "name": "design_standard_1br",
+   "type": "int"
+  },
+  {
+   "name": "design_standard_2br",
+   "type": "int"
+  },
+  {
+   "name": "design_standard_3br",
+   "type": "int"
+  },
+  {
+   "name": "design_standard_4br",
+   "type": "int"
+  },
+  {
+   "name": "design_standard_studio",
+   "type": "int"
+  },
+  {
+   "name": "design_standard_room",
+   "type": "int"
+  },
+  {
+   "name": "url",
+   "type": "text"
+  },
+  {
+   "name": "geom",
+   "type": "geo_shape"
+  }
+ ],
+ "metas": {
+  "default": {
+   "title": "Non-market housing",
+   "license": "Open Government Licence - Vancouver",
+   "data_processed": "2026-11-23T20:39:19+00:00"
+  }
+ }
+}
