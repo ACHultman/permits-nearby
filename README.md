@@ -1,5 +1,7 @@
 # permits-nearby
 
+[![CI](https://github.com/ACHultman/permits-nearby/actions/workflows/ci.yml/badge.svg)](https://github.com/ACHultman/permits-nearby/actions/workflows/ci.yml)
+
 I wanted to know what is being built near my home in Vancouver, and whether I could still say something about it. This is the part of that question the city's open data can answer: building permits issued and Council's rezoning votes near any address, refreshed daily, with a link to the city's own record on every item.
 
 **The app: https://achultman.github.io/permits-nearby/**
