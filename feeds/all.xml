@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: all of Vancouver</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/all.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/all.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2019-05758/2026-12-26/new</id>
+    <title>New: 1176 BURNABY STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2019-05758"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Feb 12, 2026. Application numbered Dec 18, 2019. Use on record: Dwelling Uses, Parking Uses (Multiple Dwelling, Parking Garage). The city's description says 12 storeys.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2021-06340/2026-12-26/new</id>
+    <title>New: 989 W 67TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2021-06340"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2025. Application numbered Dec 1, 2021. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 9 storeys. Declared construction value: $27,650,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2021-06347/2026-12-26/new</id>
+    <title>New: 1325 W 70TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2021-06347"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Aug 22, 2025. Application numbered Dec 2, 2021. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 6 storeys. The city's description says 67 dwelling units. Declared construction value: $16,563,222.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2021-06825/2026-12-26/new</id>
+    <title>New: 7576 GRANVILLE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2021-06825"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Feb 24, 2026. Application numbered Nov 24, 2021. Use on record: Dwelling Uses, Parking Uses (Multiple Dwelling, Parking Garage). The city's description says 3 storeys. Declared construction value: $8,006,600.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2022-03465/2026-12-26/new</id>
+    <title>New: 3532 E HASTINGS STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2022-03465"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Feb 19, 2025. Application numbered Jul 7, 2022. Use on record: Dwelling Uses, Parking Uses, Retail Uses (Parking Garage, Multiple Dwelling, Retail Store). Declared construction value: $10,300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-01491/2026-12-26/new</id>
+    <title>New: 7780 OAK STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2023-01491"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jul 31, 2026. Application numbered May 3, 2023. Use on record: Cultural/Recreational Uses, Institutional Uses, Parking Uses (Child Day Care Facility, Parking Garage, Community Ctr./Neighbourhood House). Declared construction value: $71,500,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-02587/2026-12-26/new</id>
+    <title>New: 2329 E 34TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2023-02587"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jan 29, 2025. Application numbered Jul 20, 2023. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 4 storeys. Declared construction value: $4,653,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-03024/2026-12-26/new</id>
+    <title>New: 433 LAKEWOOD DRIVE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2023-03024"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued May 7, 2025. Application numbered Aug 23, 2023. Use on record: Dwelling Uses, Retail Uses (Retail Store, Mixed-Use Residential Building). The city's description says 4 storeys. The city's description says 111 dwelling units. Declared construction value: $29,780,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-04053/2026-12-26/new</id>
+    <title>New: 3839 COMMERCIAL STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2023-04053"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Sep 5, 2025. Application numbered Nov 6, 2023. Use on record: Dwelling Uses, Office Uses, Retail Uses (General Office, Multiple Dwelling, Retail Store). The city's description says 4 storeys. Declared construction value: $11,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-04148/2026-12-26/new</id>
+    <title>New: 192 N RENFREW STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2023-04148"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Mar 11, 2025. Application numbered Nov 14, 2023. Use on record: Cultural/Recreational Uses (Stadium or Arena). Declared construction value: $80,200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-04351/2026-12-26/new</id>
+    <title>New: 1111 E 7TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2023-04351"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jan 10, 2025. Application numbered Nov 27, 2023. Use on record: Institutional Uses, Parking Uses, Service Uses (Motor Vehicle Repair Shop, Parking Garage, School - University or College). Declared construction value: $211,489,700.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-04686/2026-12-26/new</id>
+    <title>New: 5850 GRANVILLE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2023-04686"/>
+    <category term="other-permit"/>
+    <summary>Permit issued for salvage and abatement. Issued Jan 15, 2025. Application numbered Dec 22, 2023. Use on record: Dwelling Uses (Single Detached House w/Sec Suite).</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-00179/2026-12-26/new</id>
+    <title>New: 570 E KING EDWARD AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=riley-park&amp;r=BP-2024-00179"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Apr 14, 2025. Application numbered Jan 17, 2024. Use on record: Dwelling Uses (Apartment, Townhouse). The city's description says 125 dwelling units. Declared construction value: $41,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-01676/2026-12-26/new</id>
+    <title>New: 1025 W 42ND AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2024-01676"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Apr 24, 2025. Application numbered May 9, 2024. Use on record: Dwelling Uses, Parking Uses, Retail Uses (Parking Garage, Dwelling Unit, Not Applicable). The city's description says 361 dwelling units. Declared construction value: $111,993,200.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-02050/2026-12-26/new</id>
+    <title>New: 6028 DUNBAR STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=dunbar-southlands&amp;r=BP-2024-02050"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued May 27, 2025. Application numbered Jun 4, 2024. Use on record: Dwelling Uses (Apartment). The city's description says 7 storeys. Declared construction value: $17,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-02521/2026-12-26/new</id>
+    <title>New: 1528 W 45TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kerrisdale&amp;r=BP-2024-02521"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued May 15, 2025. Application numbered Jul 5, 2024. Use on record: Dwelling Uses, Parking Uses (Apartment, Parking Garage). The city's description says 6 storeys. The city's description says 90 dwelling units. Declared construction value: $21,366,912.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00068/2026-12-26/new</id>
+    <title>New: 2856 W 10TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2026-00068"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jan 7, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00145/2026-12-26/new</id>
+    <title>New: 5621 CULLODEN STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-00145"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jan 13, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $2,100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00146/2026-12-26/new</id>
+    <title>New: 5623 CULLODEN STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-00146"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jan 13, 2026. Use on record: Dwelling Uses (Dwelling Unit). The city's description says 2 storeys. The city's description says 2 dwelling units.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00788/2026-12-26/new</id>
+    <title>New: 4722 DRUMMOND DRIVE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-point-grey&amp;r=BP-2026-00788"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Mar 10, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01802/2026-12-26/new</id>
+    <title>New: 4866 COMMERCIAL STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-01802"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jun 1, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. The city's description says 2 dwelling units. Declared construction value: $950,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01803/2026-12-26/new</id>
+    <title>New: 4868 COMMERCIAL STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-01803"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jun 1, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. The city's description says 2 dwelling units. Declared construction value: $950,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03334/2026-12-26/new</id>
+    <title>New: 3936 PENTICTON STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-03334"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 7, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $722,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03335/2026-12-26/new</id>
+    <title>New: 3938 PENTICTON STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-03335"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 7, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $581,750.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03576/2026-12-26/new</id>
+    <title>New: 2729 MAIN STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03576"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 24, 2026. Application numbered Oct 29, 2026. Use on record: Office Uses (Health Care Office). Declared construction value: $225,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03626/2026-12-26/new</id>
+    <title>New: 319 E 47TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-03626"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Nov 3, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04052/2026-12-26/new</id>
+    <title>New: 320 GRANVILLE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04052"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 24, 2026. Application numbered Dec 9, 2026. Use on record: Office Uses (General Office). Declared construction value: $30,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04103/2026-12-26/new</id>
+    <title>New: 1177 W HASTINGS STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04103"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 24, 2026. Application numbered Dec 14, 2026. Use on record: Office Uses (General Office). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2025-05208/2026-12-26/new</id>
+    <title>New: 2856 W 10TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=DB-2025-05208"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Dec 19, 2025. Use on record: Dwelling Uses (Duplex). Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-00653/2026-12-26/new</id>
+    <title>New: 366 E 60TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-00653"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Feb 26, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $1,100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-00787/2026-12-26/new</id>
+    <title>New: 4722 DRUMMOND DRIVE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-point-grey&amp;r=DB-2026-00787"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Mar 10, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $3,839,190.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-00790/2026-12-26/new</id>
+    <title>New: 4722 DRUMMOND DRIVE #3</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-point-grey&amp;r=DB-2026-00790"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Mar 10, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 1 storey. Declared construction value: $500,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-01907/2026-12-26/new</id>
+    <title>New: 4868 COMMERCIAL STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-01907"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jun 9, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02065/2026-12-26/new</id>
+    <title>New: 637 W 24TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=south-cambie&amp;r=DB-2026-02065"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jun 19, 2026. Use on record: Dwelling Uses (Duplex). The city's description says 2 storeys. Declared construction value: $950,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02066/2026-12-26/new</id>
+    <title>New: 637 W 24TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=south-cambie&amp;r=DB-2026-02066"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jun 19, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02343/2026-12-26/new</id>
+    <title>New: 241 E 48TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-02343"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jul 13, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02406/2026-12-26/new</id>
+    <title>New: 6963 BEATRICE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-02406"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jul 16, 2026. Use on record: Dwelling Uses (Duplex). The city's description says 2 storeys. Declared construction value: $1,200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02407/2026-12-26/new</id>
+    <title>New: 6963 BEATRICE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-02407"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jul 16, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02552/2026-12-26/new</id>
+    <title>New: 3429 W 42ND AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=dunbar-southlands&amp;r=DB-2026-02552"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jul 28, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $1,294,860.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02553/2026-12-26/new</id>
+    <title>New: 3429 W 42ND AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=dunbar-southlands&amp;r=DB-2026-02553"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jul 28, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03068/2026-12-26/new</id>
+    <title>New: 3080 GRAVELEY STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03068"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Sep 11, 2026. Use on record: Dwelling Uses (Duplex). The city's description says 2 storeys. Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03202/2026-12-26/new</id>
+    <title>New: 6756 LANCASTER STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=DB-2026-03202"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Sep 21, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). The city's description says 2 storeys. Declared construction value: $850,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03203/2026-12-26/new</id>
+    <title>New: 6756 LANCASTER STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=DB-2026-03203"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Sep 21, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $330,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03336/2026-12-26/new</id>
+    <title>New: 2606 E 23RD AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=DB-2026-03336"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Oct 7, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03382/2026-12-26/new</id>
+    <title>New: 2546 ETON STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03382"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 13, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $716,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03383/2026-12-26/new</id>
+    <title>New: 2546 ETON STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03383"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Oct 13, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03449/2026-12-26/new</id>
+    <title>New: 437 E 55TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03449"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 19, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). The city's description says 2 storeys. Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03450/2026-12-26/new</id>
+    <title>New: 437 E 55TH AVENUE #3</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03450"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 19, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03451/2026-12-26/new</id>
+    <title>New: 437 E 55TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03451"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Oct 19, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03590/2026-12-26/new</id>
+    <title>New: 2748 E 6TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03590"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 30, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $750,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03591/2026-12-26/new</id>
+    <title>New: 2748 E 6TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03591"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Oct 30, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03625/2026-12-26/new</id>
+    <title>New: 319 E 47TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03625"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Nov 3, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $950,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03855/2026-12-26/new</id>
+    <title>New: 3808 W 18TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=dunbar-southlands&amp;r=DB-2026-03855"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Nov 24, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03856/2026-12-26/new</id>
+    <title>New: 3808 W 18TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=dunbar-southlands&amp;r=DB-2026-03856"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Nov 24, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2020-01550/2026-12-25/new</id>
+    <title>New: 2075 E 1ST AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2020-01550"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jan 17, 2025. Application numbered May 14, 2020. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 4 storeys. Declared construction value: $7,200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2021-00364/2026-12-25/new</id>
+    <title>New: 123 KEEFER STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2021-00364"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued May 15, 2025. Application numbered Feb 2, 2021. Use on record: Office Uses, Parking Uses, Retail Uses, Service Uses (Hotel, General Office, Parking Area, Neighbourhood Public House, Retail Store). The city's description says 10 storeys. Declared construction value: $14,710,421.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2022-02531/2026-12-25/new</id>
+    <title>New: 658 W 41ST AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2022-02531"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Feb 20, 2025. Application numbered May 16, 2022. Use on record: Office Uses, Retail Uses (General Office, Retail Store). The city's description says 11 storeys. Declared construction value: $67,000,200.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2022-05119/2026-12-25/new</id>
+    <title>New: 3625 KINGSWAY</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2022-05119"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jun 26, 2025. Application numbered Nov 14, 2022. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 6 storeys. The city's description says 38 dwelling units. Declared construction value: $6,856,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-01802/2026-12-25/new</id>
+    <title>New: 5020 EARLES STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2023-01802"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Mar 17, 2025. Application numbered May 25, 2023. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $45,262,569.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-02701/2026-12-25/new</id>
+    <title>New: 2481 GRANDVIEW HIGHWAY NORTH</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2023-02701"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Mar 8, 2025. Application numbered Jul 28, 2023. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 4 storeys. Declared construction value: $18,850,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-00444/2026-12-25/new</id>
+    <title>New: 5020 ASH STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=south-cambie&amp;r=BP-2024-00444"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jun 2, 2026. Application numbered Feb 7, 2024. Use on record: Dwelling Uses, Parking Uses (Parking Garage, Multiple Dwelling). The city's description says 4 storeys. The city's description says 35 dwelling units.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-00446/2026-12-25/new</id>
+    <title>New: 577 W 35TH AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=riley-park&amp;r=BP-2024-00446"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jun 2, 2026. Application numbered Feb 7, 2024. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 6 storeys. The city's description says 55 dwelling units.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-00658/2026-12-25/new</id>
+    <title>New: 1247 KINGSWAY</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2024-00658"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Apr 4, 2025. Application numbered Feb 26, 2024. Use on record: Dwelling Uses, Retail Uses (Multiple Dwelling, Retail Store). The city's description says 6 storeys. The city's description says 34 dwelling units. Declared construction value: $19,800,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-00732/2026-12-25/new</id>
+    <title>New: 688 TERMINAL AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=BP-2025-00732"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Feb 13, 2025. Use on record: Office Uses, Parking Uses, Retail Uses, Service Uses (General Office, Motor Vehicle Repair Shop, Parking Area, Vehicle Dealer). The city's description says 2 storeys. Declared construction value: $3,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04325/2026-12-25/new</id>
+    <title>New: 6062 MACDONALD STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kerrisdale&amp;r=BP-2025-04325"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Oct 6, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units. Declared construction value: $960,250.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04326/2026-12-25/new</id>
+    <title>New: 6060 MACDONALD STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kerrisdale&amp;r=BP-2025-04326"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Oct 6, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 1 dwelling unit. Declared construction value: $581,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04327/2026-12-25/new</id>
+    <title>New: 6064 MACDONALD STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kerrisdale&amp;r=BP-2025-04327"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Oct 6, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units. Declared construction value: $960,250.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04328/2026-12-25/new</id>
+    <title>New: 6066 MACDONALD STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kerrisdale&amp;r=BP-2025-04328"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Oct 6, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 1 dwelling unit. Declared construction value: $581,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04561/2026-12-25/new</id>
+    <title>New: 6062 MACDONALD STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kerrisdale&amp;r=BP-2025-04561"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 23, 2026. Application numbered Oct 24, 2025. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01284/2026-12-25/new</id>
+    <title>New: 1260 E 12TH AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-01284"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Apr 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units. Declared construction value: $829,250.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01285/2026-12-25/new</id>
+    <title>New: 1262 E 12TH AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-01285"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Apr 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units. Declared construction value: $829,250.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01383/2026-12-25/new</id>
+    <title>New: 8765 ASH STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-01383"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Apr 27, 2026. Use on record: Institutional Uses (Child Day Care Facility). Declared construction value: $2,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03294/2026-12-25/new</id>
+    <title>New: 650 W 41ST AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2026-03294"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Oct 1, 2026. Use on record: Retail Uses (Retail Store). Declared construction value: $2,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03743/2026-12-25/new</id>
+    <title>New: 650 W GEORGIA STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03743"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 13, 2026. Use on record: Office Uses (General Office). Declared construction value: $243,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03757/2026-12-25/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03757"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $90,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03759/2026-12-25/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03759"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $90,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03760/2026-12-25/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03760"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $90,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03761/2026-12-25/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03761"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $22,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03764/2026-12-25/new</id>
+    <title>New: 650 W GEORGIA STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03764"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $672,983.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02389/2026-12-25/new</id>
+    <title>New: 814 W 23RD AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=south-cambie&amp;r=DB-2026-02389"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Jul 15, 2026. Use on record: Dwelling Uses (Duplex). The city's description says 2 storeys. Declared construction value: $1,300,000.</summary>
+  </entry>
+</feed>

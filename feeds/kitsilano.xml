@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Kitsilano</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/kitsilano.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/kitsilano.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00068/2026-12-26/new</id>
+    <title>New: 2856 W 10TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2026-00068"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jan 7, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2025-05208/2026-12-26/new</id>
+    <title>New: 2856 W 10TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=DB-2025-05208"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Dec 19, 2025. Use on record: Dwelling Uses (Duplex). Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03270/2026-12-22/new</id>
+    <title>New: 3655 W 12TH AVENUE</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=DB-2026-03270"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Sep 28, 2026. Use on record: Dwelling Uses (Duplex). The city's description says 2 storeys. Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03271/2026-12-22/new</id>
+    <title>New: 3655 W 12TH AVENUE</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=DB-2026-03271"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 22, 2026. Application numbered Sep 28, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-01450/2026-12-18/new</id>
+    <title>New: 1025 CYPRESS STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2025-01450"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Mar 27, 2025. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $800,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02849/2026-12-18/new</id>
+    <title>New: 2268 W 3RD AVENUE</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2026-02849"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 18, 2026. Application numbered Aug 24, 2026. Use on record: Dwelling Uses, Parking Uses, Retail Uses (Retail Store, Mixed-Use Residential Building, Parking Garage). The city's description says 23 storeys. Declared construction value: $69,006,344.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03632/2026-12-17/new</id>
+    <title>New: 2070 ALMA STREET</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2026-03632"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Nov 3, 2026. Use on record: Service Uses (Beauty and Wellness Centre). Declared construction value: $30,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04022/2026-12-16/new</id>
+    <title>New: 1819 DUNBAR STREET</title>
+    <updated>2026-12-16T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2026-04022"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 16, 2026. Application numbered Dec 8, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $20,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03435/2026-12-09/new</id>
+    <title>New: 1339 CHESTNUT STREET</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=DB-2026-03435"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Oct 16, 2026. Use on record: Dwelling Uses (Townhouse). The city's description says 2 storeys. Declared construction value: $25,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03809/2026-12-04/new</id>
+    <title>New: 2370 W 2ND AVENUE #906</title>
+    <updated>2026-12-04T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2026-03809"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 4, 2026. Application numbered Nov 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03328/2026-12-04/new</id>
+    <title>New: 1998 OGDEN AVENUE</title>
+    <updated>2026-12-04T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=DB-2026-03328"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 4, 2026. Application numbered Oct 7, 2026. Use on record: Dwelling Uses (Townhouse). The city's description says 3 storeys. Declared construction value: $593,320.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03904/2026-12-03/new</id>
+    <title>New: 3346 W 11TH AVENUE</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2026-03904"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 3, 2026. Application numbered Nov 27, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $60,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03738/2026-12-02/new</id>
+    <title>New: 1681 CHESTNUT STREET</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=BP-2026-03738"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 2, 2026. Application numbered Nov 13, 2026. Use on record: Office Uses (General Office). Declared construction value: $475,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2025-02695/2026-11-26/new</id>
+    <title>New: 2175 W 7TH AVENUE</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kitsilano&amp;r=DB-2025-02695"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Nov 26, 2026. Application numbered Jun 13, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. Declared construction value: $700,000.</summary>
+  </entry>
+</feed>

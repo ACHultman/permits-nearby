@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Sunset</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/sunset.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/sunset.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03626/2026-12-26/new</id>
+    <title>New: 319 E 47TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-03626"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Nov 3, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-00653/2026-12-26/new</id>
+    <title>New: 366 E 60TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-00653"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Feb 26, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $1,100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02343/2026-12-26/new</id>
+    <title>New: 241 E 48TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-02343"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jul 13, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03449/2026-12-26/new</id>
+    <title>New: 437 E 55TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03449"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 19, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). The city's description says 2 storeys. Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03450/2026-12-26/new</id>
+    <title>New: 437 E 55TH AVENUE #3</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03450"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 19, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03451/2026-12-26/new</id>
+    <title>New: 437 E 55TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03451"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Oct 19, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03625/2026-12-26/new</id>
+    <title>New: 319 E 47TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03625"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Nov 3, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $950,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04530/2026-12-22/new</id>
+    <title>New: 710 SE MARINE DRIVE</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2025-04530"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Oct 22, 2025. Use on record: Retail Uses, Service Uses (Gasoline Station - Split Island, Not Applicable, Restaurant - Class 1). The city's description says 1 storey. Declared construction value: $5,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-03414/2026-12-21/new</id>
+    <title>New: 336 E 43RD AVENUE</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2025-03414"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 21, 2026. Application numbered Jul 30, 2025. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $1,738,200.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-03415/2026-12-21/new</id>
+    <title>New: 338 E 43RD AVENUE</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2025-03415"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 21, 2026. Application numbered Jul 30, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 1 dwelling unit.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03785/2026-12-18/new</id>
+    <title>New: 350 E KENT AVENUE SOUTH</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-03785"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Nov 18, 2026. Use on record: Wholesale Uses (Wholesaling - Class A). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03786/2026-12-18/new</id>
+    <title>New: 350 E KENT AVENUE SOUTH</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-03786"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Nov 18, 2026. Use on record: Manufacturing Uses (Food or Beverage Prod Mfg-class B). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03787/2026-12-18/new</id>
+    <title>New: 350 E KENT AVENUE SOUTH</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-03787"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Nov 18, 2026. Use on record: Wholesale Uses (Wholesaling - Class A). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03423/2026-12-15/new</id>
+    <title>New: 6779 MAIN STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-03423"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 15, 2026. Application numbered Oct 16, 2026. Use on record: Dwelling Uses (Dwelling Unit). Declared construction value: $5,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03917/2026-12-10/new</id>
+    <title>New: 888 E 51ST AVENUE</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-03917"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Nov 30, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $61,033.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02296/2026-12-07/new</id>
+    <title>New: 1021 E 58TH AVENUE #3</title>
+    <updated>2026-12-07T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-02296"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 7, 2026. Application numbered Jul 9, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $231,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03574/2026-12-07/new</id>
+    <title>New: 7933 CHESTER STREET</title>
+    <updated>2026-12-07T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-03574"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 7, 2026. Application numbered Oct 29, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $12,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03071/2026-12-02/new</id>
+    <title>New: 6451 MAIN STREET</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-03071"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 2, 2026. Application numbered Sep 11, 2026. Use on record: Office Uses (Health Care Office). Declared construction value: $850,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02338/2026-11-30/new</id>
+    <title>New: 81 E 50TH AVENUE</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-02338"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 30, 2026. Application numbered Jul 13, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). The city's description says 2 storeys. Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02339/2026-11-30/new</id>
+    <title>New: 81 E 50TH AVENUE #3</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-02339"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 30, 2026. Application numbered Jul 13, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $350,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02938/2026-11-26/new</id>
+    <title>New: 35 E 54TH AVENUE</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-02938"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Aug 31, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $80,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-00779/2026-11-25/new</id>
+    <title>New: 5843 KNIGHT STREET</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2025-00779"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 25, 2026. Application numbered Feb 18, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 4 dwelling units. Declared construction value: $1,999,998.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02657/2026-11-25/new</id>
+    <title>New: 310 E KENT AVENUE SOUTH</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=BP-2026-02657"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Aug 10, 2026. Use on record: Wholesale Uses (Wholesaling - Class A). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02899/2026-11-25/new</id>
+    <title>New: 8206 ONTARIO STREET</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=sunset&amp;r=DB-2026-02899"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Aug 27, 2026. Use on record: Wholesale Uses (Wholesaling - Class B). The city's description says 1 dwelling unit. Declared construction value: $200,000.</summary>
+  </entry>
+</feed>

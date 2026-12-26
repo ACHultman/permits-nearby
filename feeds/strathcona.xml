@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Strathcona</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/strathcona.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/strathcona.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-00732/2026-12-25/new</id>
+    <title>New: 688 TERMINAL AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=BP-2025-00732"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Feb 13, 2025. Use on record: Office Uses, Parking Uses, Retail Uses, Service Uses (General Office, Motor Vehicle Repair Shop, Parking Area, Vehicle Dealer). The city's description says 2 storeys. Declared construction value: $3,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03827/2026-12-15/new</id>
+    <title>New: 568 POWELL STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=DB-2026-03827"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 15, 2026. Application numbered Nov 20, 2026. Use on record: Dwelling Uses (Rooming House). Declared construction value: $80,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03784/2026-12-14/new</id>
+    <title>New: 329 RAILWAY STREET</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=DB-2026-03784"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Nov 18, 2026. Use on record: Office Uses (General Office). The city's description says 1 dwelling unit. Declared construction value: $2,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-03958/2026-12-09/new</id>
+    <title>New: 522 MALKIN AVENUE</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=BP-2025-03958"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 9, 2026. Application numbered Sep 5, 2025. Use on record: Dwelling Uses, Parking Uses, Retail Uses (Parking Garage, Apartment, Retail Store). Declared construction value: $99,910,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-00915/2026-12-03/new</id>
+    <title>New: 880 E GEORGIA STREET</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=DB-2026-00915"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 3, 2026. Application numbered Mar 19, 2026. Use on record: Dwelling Uses (Multiple Conversion Dwelling). Declared construction value: $17,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03840/2026-12-02/new</id>
+    <title>New: 716 HAWKS AVENUE</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=BP-2026-03840"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 2, 2026. Application numbered Nov 23, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $79,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02061/2026-11-30/new</id>
+    <title>New: 614 ALEXANDER STREET</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=BP-2026-02061"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 30, 2026. Application numbered Jun 19, 2026. Use on record: Manufacturing Uses (Miscellaneous Products Mfg-Class B). Declared construction value: $85,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02628/2026-11-25/new</id>
+    <title>New: 1050 MEDICINE RIVER BOULEVARD</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=BP-2026-02628"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Aug 6, 2026. Use on record: Institutional Uses (Hospital). Declared construction value: $397,717.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03802/2026-11-24/new</id>
+    <title>New: 601 KEEFER STREET</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=strathcona&amp;r=BP-2026-03802"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 24, 2026. Application numbered Nov 19, 2026. Use on record: Cultural/Recreational Uses (Community Ctr./Neighbourhood House). Declared construction value: $340,000.</summary>
+  </entry>
+</feed>

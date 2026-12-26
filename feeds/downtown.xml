@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Downtown</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/downtown.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/downtown.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04052/2026-12-26/new</id>
+    <title>New: 320 GRANVILLE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04052"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 24, 2026. Application numbered Dec 9, 2026. Use on record: Office Uses (General Office). Declared construction value: $30,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04103/2026-12-26/new</id>
+    <title>New: 1177 W HASTINGS STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04103"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 24, 2026. Application numbered Dec 14, 2026. Use on record: Office Uses (General Office). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2021-00364/2026-12-25/new</id>
+    <title>New: 123 KEEFER STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2021-00364"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued May 15, 2025. Application numbered Feb 2, 2021. Use on record: Office Uses, Parking Uses, Retail Uses, Service Uses (Hotel, General Office, Parking Area, Neighbourhood Public House, Retail Store). The city's description says 10 storeys. Declared construction value: $14,710,421.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03743/2026-12-25/new</id>
+    <title>New: 650 W GEORGIA STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03743"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 13, 2026. Use on record: Office Uses (General Office). Declared construction value: $243,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03757/2026-12-25/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03757"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $90,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03759/2026-12-25/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03759"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $90,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03760/2026-12-25/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03760"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $90,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03761/2026-12-25/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03761"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $22,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03764/2026-12-25/new</id>
+    <title>New: 650 W GEORGIA STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03764"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $672,983.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03881/2026-12-25/new</id>
+    <title>New: 1200 HORNBY STREET #101</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=DB-2026-03881"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Nov 25, 2026. Use on record: Retail Uses, Service Uses (Restaurant - Class 1, Laboratory, Retail Store). Declared construction value: $30,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03767/2026-12-22/new</id>
+    <title>New: 1018 SEYMOUR STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03767"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office, Health Care Office). Declared construction value: $55,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03920/2026-12-22/new</id>
+    <title>New: 650 W GEORGIA STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03920"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Nov 30, 2026. Use on record: Office Uses (General Office). Declared construction value: $16,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03985/2026-12-22/new</id>
+    <title>New: 1286 HOMER STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03985"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Dec 4, 2026. Use on record: Office Uses (General Office). Declared construction value: $130,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04124/2026-12-22/new</id>
+    <title>New: 375 WATER STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04124"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Dec 15, 2026. Use on record: Office Uses (General Office). Declared construction value: $280,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04129/2026-12-22/new</id>
+    <title>New: 375 WATER STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04129"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Dec 15, 2026. Use on record: Office Uses (General Office). Declared construction value: $75,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04130/2026-12-22/new</id>
+    <title>New: 375 WATER STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04130"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Dec 15, 2026. Use on record: Office Uses (General Office). Declared construction value: $75,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03256/2026-12-22/new</id>
+    <title>New: 688 W HASTINGS STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=DB-2026-03256"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Sep 28, 2026. Use on record: Cultural/Recreational Uses (Fitness Centre - Class 1). Declared construction value: $105,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02376/2026-12-21/new</id>
+    <title>New: 8 E HASTINGS STREET</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-02376"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 21, 2026. Application numbered Jul 15, 2026. Use on record: Dwelling Uses (Sleeping Unit). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04173/2026-12-21/new</id>
+    <title>New: 1600 HORNBY STREET #804</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04173"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 21, 2026. Application numbered Dec 16, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $50,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02919/2026-12-21/new</id>
+    <title>New: 125 KEEFER STREET</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=DB-2026-02919"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 21, 2026. Application numbered Aug 28, 2026. Use on record: Retail Uses (Retail Store). The city's description says 10 storeys. Declared construction value: $200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04180/2026-12-18/new</id>
+    <title>New: 1383 HOWE STREET #1306</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04180"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Dec 17, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $17,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03834/2026-12-17/new</id>
+    <title>New: 1075 W GEORGIA STREET</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03834"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Nov 23, 2026. Use on record: Office Uses (General Office). Declared construction value: $75,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03871/2026-12-17/new</id>
+    <title>New: 1281 HORNBY STREET</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03871"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Nov 25, 2026. Use on record: Office Uses (General Office). Declared construction value: $45,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04057/2026-12-17/new</id>
+    <title>New: 1188 QUEBEC STREET #404</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04057"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Dec 10, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01387/2026-12-16/new</id>
+    <title>New: 1155 MELVILLE STREET</title>
+    <updated>2026-12-16T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-01387"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 16, 2026. Application numbered Apr 27, 2026. Use on record: Service Uses (Restaurant - Class 1). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02561/2026-12-15/new</id>
+    <title>New: 666 BURRARD STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-02561"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 15, 2026. Application numbered Jul 28, 2026. Use on record: Retail Uses (Retail Store). The city's description says 1 storey. Declared construction value: $700,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03890/2026-12-15/new</id>
+    <title>New: 1055 W GEORGIA STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03890"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 15, 2026. Application numbered Nov 26, 2026. Use on record: Office Uses (General Office). Declared construction value: $800,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03945/2026-12-15/new</id>
+    <title>New: 1239 W GEORGIA STREET #2801</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03945"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 15, 2026. Application numbered Dec 1, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $50,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02328/2026-12-14/new</id>
+    <title>New: 777 DUNSMUIR STREET</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-02328"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Jul 10, 2026. Use on record: Retail Uses (Retail Store). Declared construction value: $100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03434/2026-12-14/new</id>
+    <title>New: 963 GRANVILLE STREET</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03434"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Oct 16, 2026. Use on record: Service Uses (Neighbourhood Public House, Beauty and Wellness Centre). Declared construction value: $25,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03728/2026-12-14/new</id>
+    <title>New: 1281 HORNBY STREET #648</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03728"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Nov 12, 2026. Use on record: Office Uses (General Office, Health Care Office). Declared construction value: $42,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03962/2026-12-14/new</id>
+    <title>New: 1122 MAINLAND STREET</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03962"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Dec 2, 2026. Use on record: Office Uses (General Office). Declared construction value: $45,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03964/2026-12-14/new</id>
+    <title>New: 777 HORNBY STREET</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03964"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Dec 2, 2026. Use on record: Office Uses (General Office). Declared construction value: $140,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04040/2026-12-14/new</id>
+    <title>New: 1055 HOMER STREET #2303</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04040"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Dec 9, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $15,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03536/2026-12-11/new</id>
+    <title>New: 777 DUNSMUIR STREET</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03536"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 11, 2026. Application numbered Oct 27, 2026. Use on record: Office Uses (General Office). Declared construction value: $100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02842/2026-12-10/new</id>
+    <title>New: 349 W GEORGIA STREET</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-02842"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Aug 24, 2026. Use on record: Service Uses (Restaurant - Class 1). Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03709/2026-12-10/new</id>
+    <title>New: 602 W HASTINGS STREET</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03709"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Nov 10, 2026. Use on record: Office Uses (General Office). Declared construction value: $24,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03839/2026-12-10/new</id>
+    <title>New: 128 W PENDER STREET</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03839"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Nov 23, 2026. Use on record: Office Uses (General Office). Declared construction value: $80,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04033/2026-12-10/new</id>
+    <title>New: 58 ALEXANDER STREET</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-04033"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Dec 9, 2026. Use on record: Service Uses (Hotel). Declared construction value: $1,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03032/2026-12-09/new</id>
+    <title>New: 1050 BEACH AVENUE</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03032"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 9, 2026. Application numbered Sep 10, 2026. Use on record: Cultural/Recreational Uses (Swimming Pool). Declared construction value: $3,366,671.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03733/2026-12-09/new</id>
+    <title>New: 400 BURRARD STREET</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03733"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Nov 13, 2026. Use on record: Office Uses (General Office). Declared construction value: $185,737.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03878/2026-12-09/new</id>
+    <title>New: 800 W PENDER STREET</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03878"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Nov 25, 2026. Use on record: Office Uses (General Office). Declared construction value: $600,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03861/2026-12-08/new</id>
+    <title>New: 650 W GEORGIA STREET</title>
+    <updated>2026-12-08T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03861"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 8, 2026. Application numbered Nov 24, 2026. Use on record: Office Uses (General Office). Declared construction value: $327,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03882/2026-12-08/new</id>
+    <title>New: 701 W GEORGIA STREET</title>
+    <updated>2026-12-08T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03882"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 8, 2026. Application numbered Nov 25, 2026. Use on record: Retail Uses (Retail Store). Declared construction value: $20,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03907/2026-12-08/new</id>
+    <title>New: 555 BURRARD STREET</title>
+    <updated>2026-12-08T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03907"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 8, 2026. Application numbered Nov 27, 2026. Use on record: Office Uses (General Office). Declared construction value: $15,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03933/2026-12-07/new</id>
+    <title>New: 1177 W HASTINGS STREET</title>
+    <updated>2026-12-07T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03933"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 7, 2026. Application numbered Dec 1, 2026. Use on record: Office Uses (General Office). Declared construction value: $15,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02731/2026-12-04/new</id>
+    <title>New: 800 ROBSON STREET</title>
+    <updated>2026-12-04T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-02731"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 4, 2026. Application numbered Aug 13, 2026. Use on record: Institutional Uses (School - University or College). Declared construction value: $3,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03951/2026-12-04/new</id>
+    <title>New: 73 WATER STREET</title>
+    <updated>2026-12-04T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03951"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 4, 2026. Application numbered Dec 2, 2026. Use on record: Retail Uses (Retail Store). Declared construction value: $260.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03241/2026-12-04/new</id>
+    <title>New: 1123 MAINLAND STREET</title>
+    <updated>2026-12-04T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=DB-2026-03241"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 4, 2026. Application numbered Sep 25, 2026. Use on record: Service Uses (Restaurant - Class 1). Declared construction value: $1,100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03737/2026-12-02/new</id>
+    <title>New: 701 W GEORGIA STREET</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03737"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 2, 2026. Application numbered Nov 13, 2026. Use on record: Office Uses (General Office). Declared construction value: $200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03752/2026-12-02/new</id>
+    <title>New: 1133 MELVILLE STREET</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03752"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 2, 2026. Application numbered Nov 16, 2026. Use on record: Office Uses (General Office). Declared construction value: $55,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03653/2026-12-01/new</id>
+    <title>New: 470 GRANVILLE STREET</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03653"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 1, 2026. Application numbered Nov 5, 2026. Use on record: Office Uses (General Office). Declared construction value: $230,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03075/2026-12-01/new</id>
+    <title>New: 1067 W CORDOVA STREET</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=DB-2026-03075"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 1, 2026. Application numbered Sep 11, 2026. Use on record: Service Uses (Restaurant - Class 1). Declared construction value: $500,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03719/2026-11-30/new</id>
+    <title>New: 750 HORNBY STREET</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03719"/>
+    <category term="other-permit"/>
+    <summary>Permit issued for a temporary building or structure. Issued Nov 30, 2026. Application numbered Nov 12, 2026. Use on record: Cultural/Recreational Uses (Museum or Archives). Declared construction value: $47,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02575/2026-11-30/new</id>
+    <title>New: 1285 W PENDER STREET</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=DB-2026-02575"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 30, 2026. Application numbered Jul 30, 2026. Use on record: Office Uses (General Office). Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03669/2026-11-27/new</id>
+    <title>New: 1199 W PENDER STREET</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03669"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 27, 2026. Application numbered Nov 5, 2026. Use on record: Office Uses (General Office). Declared construction value: $6,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03571/2026-11-27/new</id>
+    <title>New: 595 BURRARD STREET</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=DB-2026-03571"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 27, 2026. Application numbered Oct 28, 2026. Use on record: Cultural/Recreational Uses (Fitness Centre - Class 1). Declared construction value: $25,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03749/2026-11-26/new</id>
+    <title>New: 808 NELSON STREET</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03749"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Nov 16, 2026. Use on record: Office Uses (General Office). Declared construction value: $225,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03441/2026-11-25/new</id>
+    <title>New: 1280 RICHARDS STREET #2200</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03441"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Oct 16, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $75,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03496/2026-11-25/new</id>
+    <title>New: 700 W GEORGIA STREET</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03496"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Oct 22, 2026. Use on record: Office Uses (General Office). Declared construction value: $120,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03645/2026-11-25/new</id>
+    <title>New: 1208 HOMER STREET #135</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03645"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Nov 4, 2026. Use on record: Office Uses (General Office). Declared construction value: $450.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03562/2026-11-24/new</id>
+    <title>New: 183 TERMINAL AVENUE</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03562"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 24, 2026. Application numbered Oct 28, 2026. Use on record: Office Uses (Financial Institution). Declared construction value: $2,100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03741/2026-11-24/new</id>
+    <title>New: 320 GRANVILLE STREET #550</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03741"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 24, 2026. Application numbered Nov 13, 2026. Use on record: Office Uses (General Office). Declared construction value: $320,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03811/2026-11-24/new</id>
+    <title>New: 1155 MAINLAND STREET #301</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=downtown&amp;r=BP-2026-03811"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 24, 2026. Application numbered Nov 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $90,000.</summary>
+  </entry>
+</feed>

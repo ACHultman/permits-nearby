@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Shaughnessy</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/shaughnessy.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/shaughnessy.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02492/2026-12-01/new</id>
+    <title>New: 4770 CONNAUGHT DRIVE</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=shaughnessy&amp;r=DB-2026-02492"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 1, 2026. Application numbered Jul 23, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $600,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03317/2026-11-30/new</id>
+    <title>New: 4590 BEVERLY CRESCENT</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=shaughnessy&amp;r=DB-2026-03317"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 30, 2026. Application numbered Oct 6, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $28,000.</summary>
+  </entry>
+</feed>

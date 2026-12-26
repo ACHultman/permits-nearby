@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Grandview-Woodland</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/grandview-woodland.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/grandview-woodland.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-03024/2026-12-26/new</id>
+    <title>New: 433 LAKEWOOD DRIVE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2023-03024"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued May 7, 2025. Application numbered Aug 23, 2023. Use on record: Dwelling Uses, Retail Uses (Retail Store, Mixed-Use Residential Building). The city's description says 4 storeys. The city's description says 111 dwelling units. Declared construction value: $29,780,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2020-01550/2026-12-25/new</id>
+    <title>New: 2075 E 1ST AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2020-01550"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jan 17, 2025. Application numbered May 14, 2020. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 4 storeys. Declared construction value: $7,200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00923/2026-12-22/new</id>
+    <title>New: 1355 NANAIMO STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2026-00923"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Mar 19, 2026. Use on record: Dwelling Uses, Retail Uses (Dwelling Unit, Retail Store). The city's description says 6 storeys. The city's description says 70 dwelling units. Declared construction value: $20,847,300.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2024-04322/2026-12-22/new</id>
+    <title>New: 2124 E 6TH AVENUE</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=DB-2024-04322"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Nov 1, 2024. Use on record: Dwelling Uses (Duplex). The city's description says 2 storeys. Declared construction value: $875,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03638/2026-12-16/new</id>
+    <title>New: 1768 E HASTINGS STREET</title>
+    <updated>2026-12-16T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2026-03638"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 16, 2026. Application numbered Nov 3, 2026. Use on record: Retail Uses, Service Uses (Motor Vehicle Repair Shop, Vehicle Dealer). The city's description says 2 storeys. Declared construction value: $200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03640/2026-12-16/new</id>
+    <title>New: 1738 E HASTINGS STREET</title>
+    <updated>2026-12-16T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2026-03640"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 16, 2026. Application numbered Nov 4, 2026. Use on record: Manufacturing Uses (Wood Products Mfg - Class A). The city's description says 1 storey. Declared construction value: $200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-04603/2026-12-15/new</id>
+    <title>New: 2124 E 6TH AVENUE</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2024-04603"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 15, 2026. Application numbered Nov 21, 2024. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03550/2026-12-10/new</id>
+    <title>New: 2130 E 3RD AVENUE</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2026-03550"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Oct 28, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $150,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03954/2026-12-09/new</id>
+    <title>New: 1650 E 5TH AVENUE</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2026-03954"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Dec 2, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $50,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03229/2026-12-07/new</id>
+    <title>New: 1146 COMMERCIAL DRIVE</title>
+    <updated>2026-12-07T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=DB-2026-03229"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 7, 2026. Application numbered Sep 24, 2026. Use on record: Retail Uses, Service Uses (Animal Clinic, Retail Store, Restaurant - Class 1). Declared construction value: $350,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-01418/2026-12-03/new</id>
+    <title>New: 2228 FRANKLIN STREET</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=DB-2026-01418"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 3, 2026. Application numbered Apr 29, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03421/2026-11-26/new</id>
+    <title>New: 1725 E PENDER STREET</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=grandview-woodland&amp;r=BP-2026-03421"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Oct 16, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $50,000.</summary>
+  </entry>
+</feed>

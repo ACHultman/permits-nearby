@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Fairview</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/fairview.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/fairview.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04028/2026-12-22/new</id>
+    <title>New: 2775 LAUREL STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-04028"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Dec 8, 2026. Use on record: Institutional Uses (Hospital). Declared construction value: $200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02927/2026-12-21/new</id>
+    <title>New: 1087 W 16TH AVENUE</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-02927"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 21, 2026. Application numbered Aug 31, 2026. Use on record: Dwelling Uses (Dwelling Unit). The city's description says 6 storeys. The city's description says 133 dwelling units. Declared construction value: $32,308,380.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03476/2026-12-21/new</id>
+    <title>New: 555 W 8TH AVENUE</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03476"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 21, 2026. Application numbered Oct 21, 2026. Use on record: Office Uses (Health Care Office). Declared construction value: $643,707.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03530/2026-12-21/new</id>
+    <title>New: 575 W 8TH AVENUE</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03530"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 21, 2026. Application numbered Oct 27, 2026. Use on record: Office Uses (Health Care Office). Declared construction value: $643,707.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04050/2026-12-21/new</id>
+    <title>New: 3022 GRANVILLE STREET</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-04050"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 21, 2026. Application numbered Dec 9, 2026. Use on record: Office Uses (Financial Institution). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2025-03537/2026-12-18/new</id>
+    <title>New: 1347 W 7TH AVENUE</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2025-03537"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Aug 7, 2025. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $1,130,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03693/2026-12-17/new</id>
+    <title>New: 1477 W BROADWAY</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03693"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Nov 9, 2026. Use on record: Office Uses (General Office). Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2025-04211/2026-12-16/new</id>
+    <title>New: 780 W 15TH AVENUE</title>
+    <updated>2026-12-16T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2025-04211"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 16, 2026. Application numbered Sep 23, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 4 storeys. Declared construction value: $6,500,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03981/2026-12-15/new</id>
+    <title>New: 520 W 6TH AVENUE</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03981"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 15, 2026. Application numbered Dec 3, 2026. Use on record: Office Uses (General Office). Declared construction value: $250,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04015/2026-12-15/new</id>
+    <title>New: 1622 W 7TH AVENUE</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-04015"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 15, 2026. Application numbered Dec 8, 2026. Use on record: Dwelling Uses, Office Uses (General Office, Mixed-Use Residential Building). Declared construction value: $9,850.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01338/2026-12-09/new</id>
+    <title>New: 850 W 13TH AVENUE</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-01338"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 9, 2026. Application numbered Apr 22, 2026. Use on record: Dwelling Uses, Institutional Uses (Child Day Care Facility, Mixed-Use Residential Building, Multiple Dwelling). The city's description says 22 storeys. The city's description says 507 dwelling units. Declared construction value: $108,586,822.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03606/2026-12-09/new</id>
+    <title>New: 1638 W 3RD AVENUE</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2026-03606"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Nov 2, 2026. Use on record: Office Uses, Wholesale Uses (General Office, Wholesaling - Class A). Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03735/2026-12-09/new</id>
+    <title>New: 730 W 7TH AVENUE #13</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2026-03735"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Nov 13, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $4,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03041/2026-12-08/new</id>
+    <title>New: 1770 W 7TH AVENUE</title>
+    <updated>2026-12-08T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03041"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 8, 2026. Application numbered Sep 10, 2026. Use on record: Office Uses (General Office, Health Care Office). Declared construction value: $100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03724/2026-12-08/new</id>
+    <title>New: 555 W 8TH AVENUE</title>
+    <updated>2026-12-08T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03724"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 8, 2026. Application numbered Nov 12, 2026. Use on record: Office Uses (Health Care Office). The city's description says 1 dwelling unit. Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03807/2026-12-08/new</id>
+    <title>New: 1108 W 8TH AVENUE</title>
+    <updated>2026-12-08T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03807"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 8, 2026. Application numbered Nov 19, 2026. Use on record: Office Uses, Service Uses (General Office, School - Arts or Self-Improvement). Declared construction value: $50,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03888/2026-12-03/new</id>
+    <title>New: 1501 W BROADWAY</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03888"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 3, 2026. Application numbered Nov 26, 2026. Use on record: Office Uses (General Office). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03401/2026-12-03/new</id>
+    <title>New: 1081 W 16TH AVENUE</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2026-03401"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 3, 2026. Application numbered Oct 15, 2026. Use on record: Dwelling Uses (Multiple Conversion Dwelling). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03402/2026-12-03/new</id>
+    <title>New: 1111 W 16TH AVENUE</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2026-03402"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 3, 2026. Application numbered Oct 15, 2026. Use on record: Dwelling Uses (Multiple Conversion Dwelling). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03403/2026-12-03/new</id>
+    <title>New: 1083 W 16TH AVENUE</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2026-03403"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 3, 2026. Application numbered Oct 15, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03404/2026-12-03/new</id>
+    <title>New: 1121 W 16TH AVENUE</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2026-03404"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 3, 2026. Application numbered Oct 15, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03405/2026-12-03/new</id>
+    <title>New: 1131 W 16TH AVENUE</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=DB-2026-03405"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 3, 2026. Application numbered Oct 15, 2026. Use on record: Dwelling Uses (Multiple Conversion Dwelling). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03611/2026-12-02/new</id>
+    <title>New: 1266 W 13TH AVENUE #208</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03611"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 2, 2026. Application numbered Nov 2, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $260,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03734/2026-11-30/new</id>
+    <title>New: 1285 W BROADWAY</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=fairview&amp;r=BP-2026-03734"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 30, 2026. Application numbered Nov 13, 2026. Use on record: Office Uses (Health Care Office). Declared construction value: $50,000.</summary>
+  </entry>
+</feed>

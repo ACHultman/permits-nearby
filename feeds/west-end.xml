@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: West End</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/west-end.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/west-end.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2019-05758/2026-12-26/new</id>
+    <title>New: 1176 BURNABY STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2019-05758"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Feb 12, 2026. Application numbered Dec 18, 2019. Use on record: Dwelling Uses, Parking Uses (Multiple Dwelling, Parking Garage). The city's description says 12 storeys.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-05040/2026-12-22/new</id>
+    <title>New: 1065 PACIFIC STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2025-05040"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Dec 4, 2025. Use on record: Dwelling Uses, Parking Uses (Apartment, Parking Garage). The city's description says 33 storeys. The city's description says 178 dwelling units. Declared construction value: $71,915,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03974/2026-12-22/new</id>
+    <title>New: 2055 PENDRELL STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03974"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Dec 3, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $65,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03074/2026-12-21/new</id>
+    <title>New: 1128 W GEORGIA STREET</title>
+    <updated>2026-12-21T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03074"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 21, 2026. Application numbered Sep 11, 2026. Use on record: Service Uses (Hotel, Restaurant - Class 1). Declared construction value: $3,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04161/2026-12-18/new</id>
+    <title>New: 1320 BUTE STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-04161"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Dec 16, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04176/2026-12-18/new</id>
+    <title>New: 945 JERVIS STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-04176"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Dec 16, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-01323/2026-12-15/new</id>
+    <title>New: 1525 ROBSON STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2025-01323"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 15, 2026. Application numbered Mar 20, 2025. Use on record: Dwelling Uses, Retail Uses (Grocery or Drug Store, Mixed-Use Residential Building, Retail Store). The city's description says 393 dwelling units. Declared construction value: $180,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03439/2026-12-14/new</id>
+    <title>New: 1128 W GEORGIA STREET</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=DB-2026-03439"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Oct 16, 2026. Use on record: Service Uses (Hotel). Declared construction value: $2,800,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03544/2026-12-11/new</id>
+    <title>New: 755 BURRARD STREET</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03544"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 11, 2026. Application numbered Oct 27, 2026. Use on record: Office Uses (General Office). Declared construction value: $9,214.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04030/2026-12-11/new</id>
+    <title>New: 1403 BEACH AVENUE #3B</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-04030"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 11, 2026. Application numbered Dec 9, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $150,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03956/2026-12-10/new</id>
+    <title>New: 1030 W GEORGIA STREET</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03956"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Dec 2, 2026. Use on record: Office Uses (General Office). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02374/2026-12-09/new</id>
+    <title>New: 1272 COMOX STREET</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-02374"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Jul 15, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $700,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03900/2026-12-03/new</id>
+    <title>New: 1311 BEACH AVENUE</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03900"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 3, 2026. Application numbered Nov 27, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $150,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03443/2026-12-02/new</id>
+    <title>New: 1128 W GEORGIA STREET</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03443"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 2, 2026. Application numbered Oct 16, 2026. Use on record: Service Uses (Hotel). Declared construction value: $8,300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03736/2026-12-01/new</id>
+    <title>New: 1740 COMOX STREET #1003</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03736"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 1, 2026. Application numbered Nov 13, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $30,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-01347/2026-11-26/new</id>
+    <title>New: 1255 DAVIE STREET</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=DB-2026-01347"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Apr 23, 2026. Use on record: Retail Uses (Grocery or Drug Store). Declared construction value: $920,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03824/2026-11-25/new</id>
+    <title>New: 2055 PENDRELL STREET</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03824"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Nov 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03836/2026-11-25/new</id>
+    <title>New: 1835 MORTON AVENUE</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03836"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Nov 23, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $350,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03748/2026-11-24/new</id>
+    <title>New: 1166 ALBERNI STREET</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=west-end&amp;r=BP-2026-03748"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 24, 2026. Application numbered Nov 16, 2026. Use on record: Office Uses (General Office). Declared construction value: $18,000.</summary>
+  </entry>
+</feed>

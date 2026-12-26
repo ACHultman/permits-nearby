@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Killarney</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/killarney.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/killarney.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03202/2026-12-26/new</id>
+    <title>New: 6756 LANCASTER STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=DB-2026-03202"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Sep 21, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). The city's description says 2 storeys. Declared construction value: $850,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03203/2026-12-26/new</id>
+    <title>New: 6756 LANCASTER STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=DB-2026-03203"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Sep 21, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $330,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00109/2026-12-22/new</id>
+    <title>New: 5888 ORMIDALE STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=BP-2026-00109"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Jan 9, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $690,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00111/2026-12-22/new</id>
+    <title>New: 5886 ORMIDALE STREET</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=BP-2026-00111"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Jan 9, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $610,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03770/2026-12-11/new</id>
+    <title>New: 6348 KERR STREET</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=BP-2026-03770"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 11, 2026. Application numbered Nov 17, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03808/2026-11-26/new</id>
+    <title>New: 7016 WERKS DRIVE</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=BP-2026-03808"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Nov 20, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $12,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03183/2026-11-26/new</id>
+    <title>New: 3675 BORHAM CRESCENT</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=DB-2026-03183"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Sep 18, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $120,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02939/2026-11-25/new</id>
+    <title>New: 3237 COLERIDGE AVENUE #3</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=killarney&amp;r=DB-2026-02939"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 25, 2026. Application numbered Aug 31, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $300,000.</summary>
+  </entry>
+</feed>

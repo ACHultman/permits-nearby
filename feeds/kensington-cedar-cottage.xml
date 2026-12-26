@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Kensington-Cedar Cottage</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/kensington-cedar-cottage.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/kensington-cedar-cottage.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-04053/2026-12-26/new</id>
+    <title>New: 3839 COMMERCIAL STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2023-04053"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Sep 5, 2025. Application numbered Nov 6, 2023. Use on record: Dwelling Uses, Office Uses, Retail Uses (General Office, Multiple Dwelling, Retail Store). The city's description says 4 storeys. Declared construction value: $11,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00145/2026-12-26/new</id>
+    <title>New: 5621 CULLODEN STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-00145"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jan 13, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $2,100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00146/2026-12-26/new</id>
+    <title>New: 5623 CULLODEN STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-00146"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jan 13, 2026. Use on record: Dwelling Uses (Dwelling Unit). The city's description says 2 storeys. The city's description says 2 dwelling units.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01802/2026-12-26/new</id>
+    <title>New: 4866 COMMERCIAL STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-01802"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jun 1, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. The city's description says 2 dwelling units. Declared construction value: $950,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01803/2026-12-26/new</id>
+    <title>New: 4868 COMMERCIAL STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-01803"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jun 1, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. The city's description says 2 dwelling units. Declared construction value: $950,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-01907/2026-12-26/new</id>
+    <title>New: 4868 COMMERCIAL STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-01907"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jun 9, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-00658/2026-12-25/new</id>
+    <title>New: 1247 KINGSWAY</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2024-00658"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Apr 4, 2025. Application numbered Feb 26, 2024. Use on record: Dwelling Uses, Retail Uses (Multiple Dwelling, Retail Store). The city's description says 6 storeys. The city's description says 34 dwelling units. Declared construction value: $19,800,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03242/2026-12-22/new</id>
+    <title>New: 744 E 39TH AVENUE</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-03242"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Sep 25, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). Declared construction value: $90,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04547/2026-12-18/new</id>
+    <title>New: 3542 WALKER STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2025-04547"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 18, 2026. Application numbered Oct 23, 2025. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $600,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04548/2026-12-18/new</id>
+    <title>New: 3539 COPLEY STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2025-04548"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 18, 2026. Application numbered Oct 23, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. The city's description says 1 dwelling unit. Declared construction value: $500,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03732/2026-12-18/new</id>
+    <title>New: 2397 E 11TH AVENUE</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-03732"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Nov 13, 2026. Use on record: Retail Uses (Small-Scale Pharmacy). Declared construction value: $125,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04147/2026-12-18/new</id>
+    <title>New: 4550 FRASER STREET #214</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-04147"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Dec 16, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $30,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04166/2026-12-18/new</id>
+    <title>New: 1259 KINGSWAY</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-04166"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Dec 16, 2026. Use on record: Retail Uses (Retail Store). Declared construction value: $3,900.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03600/2026-12-17/new</id>
+    <title>New: 915 E 23RD AVENUE</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-03600"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Oct 30, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $225,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03185/2026-12-17/new</id>
+    <title>New: 1698 E 12TH AVENUE</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-03185"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Sep 18, 2026. Use on record: Cultural/Recreational Uses (Fitness Centre). Declared construction value: $150,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03510/2026-12-14/new</id>
+    <title>New: 2134 E 33RD AVENUE</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-03510"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 14, 2026. Application numbered Oct 23, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). Declared construction value: $8,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03868/2026-12-14/new</id>
+    <title>New: 3895 VICTORIA DRIVE</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-03868"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 14, 2026. Application numbered Nov 25, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03870/2026-12-14/new</id>
+    <title>New: 1989 E 22ND AVENUE</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-03870"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 14, 2026. Application numbered Nov 25, 2026. Use on record: Dwelling Uses (Laneway House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03934/2026-12-11/new</id>
+    <title>New: 4355 INVERNESS STREET</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-03934"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 11, 2026. Application numbered Dec 1, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $60,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-01989/2026-12-10/new</id>
+    <title>New: 4977 CULLODEN STREET</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-01989"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 10, 2026. Application numbered Jun 15, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). The city's description says 2 storeys. Declared construction value: $600,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02026/2026-12-10/new</id>
+    <title>New: 4977 CULLODEN STREET #3</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-02026"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 10, 2026. Application numbered Jun 17, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $250,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-02592/2026-12-08/new</id>
+    <title>New: 2231 E 41ST AVENUE</title>
+    <updated>2026-12-08T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2025-02592"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 8, 2026. Application numbered Jun 6, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 5 storeys. The city's description says 74 dwelling units. Declared construction value: $19,400,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02029/2026-12-07/new</id>
+    <title>New: 4977 CULLODEN STREET</title>
+    <updated>2026-12-07T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-02029"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 7, 2026. Application numbered Jun 17, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03835/2026-12-03/new</id>
+    <title>New: 2238 KINGSWAY</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-03835"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 3, 2026. Application numbered Nov 23, 2026. Use on record: Dwelling Uses, Office Uses, Service Uses (Laundromat or Dry Cleaning Establ., Barber Shop or Beauty Salon, Not Applicable, Multiple Dwelling). Declared construction value: $250,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02674/2026-12-02/new</id>
+    <title>New: 780 E 33RD AVENUE</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-02674"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 2, 2026. Application numbered Aug 10, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). The city's description says 2 storeys. Declared construction value: $950,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02675/2026-12-02/new</id>
+    <title>New: 780 E 33RD AVENUE #3</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-02675"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 2, 2026. Application numbered Aug 10, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02676/2026-12-02/new</id>
+    <title>New: 780 E 33RD AVENUE</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-02676"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 2, 2026. Application numbered Aug 10, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02532/2026-12-01/new</id>
+    <title>New: 3195 GARDEN DRIVE</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-02532"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 1, 2026. Application numbered Jul 27, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $1,090,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02533/2026-12-01/new</id>
+    <title>New: 3193 GARDEN DRIVE</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-02533"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 1, 2026. Application numbered Jul 27, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $1,244,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02807/2026-12-01/new</id>
+    <title>New: 835 E 31ST AVENUE</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-02807"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 1, 2026. Application numbered Aug 19, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $110,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03832/2026-11-27/new</id>
+    <title>New: 3328 FRASER STREET</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-03832"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 27, 2026. Application numbered Nov 20, 2026. Use on record: Institutional Uses (Social Service Centre). Declared construction value: $5,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03800/2026-11-25/new</id>
+    <title>New: 1606 E 11TH AVENUE</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=BP-2026-03800"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Nov 19, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $148,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02534/2026-11-25/new</id>
+    <title>New: 3195 GARDEN DRIVE</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=kensington-cedar-cottage&amp;r=DB-2026-02534"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Nov 25, 2026. Application numbered Jul 27, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+</feed>

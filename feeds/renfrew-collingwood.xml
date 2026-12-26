@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Renfrew-Collingwood</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/renfrew-collingwood.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/renfrew-collingwood.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-02587/2026-12-26/new</id>
+    <title>New: 2329 E 34TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2023-02587"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jan 29, 2025. Application numbered Jul 20, 2023. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 4 storeys. Declared construction value: $4,653,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03334/2026-12-26/new</id>
+    <title>New: 3936 PENTICTON STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-03334"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 7, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $722,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03335/2026-12-26/new</id>
+    <title>New: 3938 PENTICTON STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-03335"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 7, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $581,750.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03336/2026-12-26/new</id>
+    <title>New: 2606 E 23RD AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=DB-2026-03336"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Oct 7, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2022-05119/2026-12-25/new</id>
+    <title>New: 3625 KINGSWAY</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2022-05119"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jun 26, 2025. Application numbered Nov 14, 2022. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 6 storeys. The city's description says 38 dwelling units. Declared construction value: $6,856,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-01802/2026-12-25/new</id>
+    <title>New: 5020 EARLES STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2023-01802"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Mar 17, 2025. Application numbered May 25, 2023. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $45,262,569.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-02701/2026-12-25/new</id>
+    <title>New: 2481 GRANDVIEW HIGHWAY NORTH</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2023-02701"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Mar 8, 2025. Application numbered Jul 28, 2023. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 4 storeys. Declared construction value: $18,850,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04929/2026-12-22/new</id>
+    <title>New: 3614 E 25TH AVENUE</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2025-04929"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Nov 26, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 1 dwelling unit. Declared construction value: $2,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04930/2026-12-22/new</id>
+    <title>New: 3612 E 25TH AVENUE</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2025-04930"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Nov 26, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 1 dwelling unit.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04083/2026-12-15/new</id>
+    <title>New: 5275 MCKINNON STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2025-04083"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 15, 2026. Application numbered Sep 12, 2025. Use on record: Cultural/Recreational Uses (Park or Playground). Declared construction value: $3,200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03961/2026-12-15/new</id>
+    <title>New: 5275 MCKINNON STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-03961"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 15, 2026. Application numbered Dec 2, 2026. Use on record: Cultural/Recreational Uses (Park or Playground). Declared construction value: $35,649.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01273/2026-12-14/new</id>
+    <title>New: 3692 E 24TH AVENUE</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-01273"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 14, 2026. Application numbered Apr 17, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $2,400,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01274/2026-12-14/new</id>
+    <title>New: 3690 E 24TH AVENUE</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-01274"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 14, 2026. Application numbered Apr 17, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03526/2026-12-14/new</id>
+    <title>New: 3692 E 24TH AVENUE</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=DB-2026-03526"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 14, 2026. Application numbered Oct 26, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $45,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-03615/2026-12-11/new</id>
+    <title>New: 3448 CORNETT ROAD</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2025-03615"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 11, 2026. Application numbered Aug 13, 2025. Use on record: Transportation and Storage Uses (Bulk Data Storage). The city's description says 3 storeys. Declared construction value: $75,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03282/2026-12-09/new</id>
+    <title>New: 2790 KINGSWAY</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-03282"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Sep 29, 2026. Use on record: Service Uses (Restaurant - Class 1). Declared construction value: $350,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03971/2026-12-07/new</id>
+    <title>New: 5189 GASTON STREET #809</title>
+    <updated>2026-12-07T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-03971"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 7, 2026. Application numbered Dec 3, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $2,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03146/2026-12-01/new</id>
+    <title>New: 2905 SKEENA STREET</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=BP-2026-03146"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 1, 2026. Application numbered Sep 15, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02507/2026-11-26/new</id>
+    <title>New: 5516 CLARENDON STREET</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=DB-2026-02507"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 26, 2026. Application numbered Jul 24, 2026. Use on record: Dwelling Uses (Duplex w/Secondary Suite). The city's description says 2 storeys. Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03396/2026-11-26/new</id>
+    <title>New: 5556 EARLES STREET</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=renfrew-collingwood&amp;r=DB-2026-03396"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Oct 14, 2026. Use on record: Dwelling Uses (Dwelling Unit). Declared construction value: $125,000.</summary>
+  </entry>
+</feed>

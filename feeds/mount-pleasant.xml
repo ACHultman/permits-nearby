@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Mount Pleasant</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/mount-pleasant.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/mount-pleasant.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-04351/2026-12-26/new</id>
+    <title>New: 1111 E 7TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2023-04351"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jan 10, 2025. Application numbered Nov 27, 2023. Use on record: Institutional Uses, Parking Uses, Service Uses (Motor Vehicle Repair Shop, Parking Garage, School - University or College). Declared construction value: $211,489,700.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03576/2026-12-26/new</id>
+    <title>New: 2729 MAIN STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03576"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 24, 2026. Application numbered Oct 29, 2026. Use on record: Office Uses (Health Care Office). Declared construction value: $225,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01284/2026-12-25/new</id>
+    <title>New: 1260 E 12TH AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-01284"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Apr 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units. Declared construction value: $829,250.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01285/2026-12-25/new</id>
+    <title>New: 1262 E 12TH AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-01285"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 23, 2026. Application numbered Apr 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units. Declared construction value: $829,250.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03128/2026-12-18/new</id>
+    <title>New: 360 W 2ND AVENUE</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03128"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 18, 2026. Application numbered Sep 15, 2026. Use on record: Dwelling Uses, Manufacturing Uses (Not Applicable, Multiple Dwelling). The city's description says 29 storeys. Declared construction value: $93,750,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02292/2026-12-18/new</id>
+    <title>New: 177 W 7TH AVENUE</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=DB-2026-02292"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Jul 9, 2026. Use on record: Service Uses (Restaurant - Class 1). Declared construction value: $400,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04045/2026-12-17/new</id>
+    <title>New: 665 E 6TH AVENUE #425</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-04045"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Dec 9, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $150,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03768/2026-12-11/new</id>
+    <title>New: 2233 COLUMBIA STREET</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03768"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 11, 2026. Application numbered Nov 17, 2026. Use on record: Office Uses (General Office). Declared construction value: $100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04027/2026-12-10/new</id>
+    <title>New: 489 W 2ND AVENUE</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-04027"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Dec 8, 2026. Use on record: Cultural/Recreational Uses (Fitness Centre - Class 1). Declared construction value: $15,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03668/2026-12-09/new</id>
+    <title>New: 307 W BROADWAY</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03668"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Nov 5, 2026. Use on record: Institutional Uses (Social Service Centre). Declared construction value: $130,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00755/2026-12-07/new</id>
+    <title>New: 2808 WINDSOR STREET</title>
+    <updated>2026-12-07T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-00755"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 7, 2026. Application numbered Mar 6, 2026. Use on record: Institutional Uses (Child Day Care Facility). Declared construction value: $202,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03755/2026-12-07/new</id>
+    <title>New: 111 W 10TH AVENUE</title>
+    <updated>2026-12-07T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03755"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 7, 2026. Application numbered Nov 17, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $12,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03010/2026-12-06/new</id>
+    <title>New: 425 W 6TH AVENUE</title>
+    <updated>2026-12-06T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03010"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 6, 2026. Application numbered Sep 8, 2026. Use on record: Cultural/Recreational Uses (Fitness Centre - Class 1). Declared construction value: $240,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02989/2026-12-01/new</id>
+    <title>New: 133 W 5TH AVENUE</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-02989"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 1, 2026. Application numbered Sep 4, 2026. Use on record: Cultural/Recreational Uses, Wholesale Uses (Wholesaling - Class A, Club). Declared construction value: $200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-01517/2026-11-27/new</id>
+    <title>New: 233 E 11TH AVENUE</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2025-01517"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 27, 2026. Application numbered Apr 1, 2025. Use on record: Dwelling Uses, Institutional Uses (Dwelling Unit, Church). The city's description says 5 storeys. The city's description says 45 dwelling units. Declared construction value: $25,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03602/2026-11-27/new</id>
+    <title>New: 2180 MAIN STREET</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03602"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 27, 2026. Application numbered Oct 30, 2026. Use on record: Cultural/Recreational Uses, Retail Uses (Fitness Centre - Class 1, Retail Store). Declared construction value: $3,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03500/2026-11-26/new</id>
+    <title>New: 210 W BROADWAY</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03500"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Oct 22, 2026. Use on record: Office Uses (General Office). Declared construction value: $150,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03222/2026-11-26/new</id>
+    <title>New: 1083 E 14TH AVENUE #3</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=DB-2026-03222"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 26, 2026. Application numbered Sep 23, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $228,785.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03596/2026-11-24/new</id>
+    <title>New: 18 W BROADWAY</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=mount-pleasant&amp;r=BP-2026-03596"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 24, 2026. Application numbered Oct 30, 2026. Use on record: Retail Uses (Retail Store). Declared construction value: $45,000.</summary>
+  </entry>
+</feed>

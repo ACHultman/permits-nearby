@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Victoria-Fraserview</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/victoria-fraserview.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/victoria-fraserview.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02406/2026-12-26/new</id>
+    <title>New: 6963 BEATRICE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-02406"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Jul 16, 2026. Use on record: Dwelling Uses (Duplex). The city's description says 2 storeys. Declared construction value: $1,200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02407/2026-12-26/new</id>
+    <title>New: 6963 BEATRICE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-02407"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Jul 16, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03763/2026-12-22/new</id>
+    <title>New: 6378 BRUCE STREET #3</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-03763"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 22, 2026. Application numbered Nov 17, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $10,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03584/2026-12-22/new</id>
+    <title>New: 6378 BRUCE STREET #3</title>
+    <updated>2026-12-22T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-03584"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2026. Application numbered Oct 30, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $500,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04041/2026-12-18/new</id>
+    <title>New: 5908 CLARENDON STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-04041"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Dec 9, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $4,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-01851/2026-12-18/new</id>
+    <title>New: 5908 CLARENDON STREET #3</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-01851"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 18, 2026. Application numbered Jun 4, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $350,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03529/2026-12-16/new</id>
+    <title>New: 1480 E 49TH AVENUE</title>
+    <updated>2026-12-16T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-03529"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 16, 2026. Application numbered Oct 27, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $5,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03261/2026-12-14/new</id>
+    <title>New: 1480 E 49TH AVENUE</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-03261"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 14, 2026. Application numbered Sep 28, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). The city's description says 2 storeys. Declared construction value: $642,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02448/2026-12-11/new</id>
+    <title>New: 2075 E 44TH AVENUE</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-02448"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 11, 2026. Application numbered Jul 21, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02449/2026-12-11/new</id>
+    <title>New: 2077 E 44TH AVENUE</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-02449"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 11, 2026. Application numbered Jul 21, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03858/2026-12-09/new</id>
+    <title>New: 1955 NASSAU DRIVE</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-03858"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 9, 2026. Application numbered Nov 24, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $85,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04095/2026-12-03/new</id>
+    <title>New: 8366 BEATRICE STREET</title>
+    <updated>2026-12-03T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2025-04095"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 3, 2026. Application numbered Sep 14, 2025. Use on record: Dwelling Uses (Apartment, Townhouse). The city's description says 36 dwelling units. Declared construction value: $8,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00937/2026-12-02/new</id>
+    <title>New: 2354 HARRISON DRIVE</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-00937"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 2, 2026. Application numbered Mar 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00938/2026-12-02/new</id>
+    <title>New: 2356 HARRISON DRIVE</title>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-00938"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 2, 2026. Application numbered Mar 20, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02770/2026-12-01/new</id>
+    <title>New: 5849 CLARENDON STREET</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-02770"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 1, 2026. Application numbered Aug 17, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03843/2026-11-25/new</id>
+    <title>New: 2092 SCARBORO AVENUE</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=DB-2026-03843"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Nov 24, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $15,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03778/2026-11-24/new</id>
+    <title>New: 7801 ARGYLE STREET</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=victoria-fraserview&amp;r=BP-2026-03778"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 24, 2026. Application numbered Nov 18, 2026. Use on record: Institutional Uses (Hospital). The city's description says 3 storeys. Declared construction value: $130,000.</summary>
+  </entry>
+</feed>

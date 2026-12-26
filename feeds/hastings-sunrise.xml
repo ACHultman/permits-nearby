@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Hastings-Sunrise</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/hastings-sunrise.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/hastings-sunrise.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2022-03465/2026-12-26/new</id>
+    <title>New: 3532 E HASTINGS STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2022-03465"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Feb 19, 2025. Application numbered Jul 7, 2022. Use on record: Dwelling Uses, Parking Uses, Retail Uses (Parking Garage, Multiple Dwelling, Retail Store). Declared construction value: $10,300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-04148/2026-12-26/new</id>
+    <title>New: 192 N RENFREW STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2023-04148"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Mar 11, 2025. Application numbered Nov 14, 2023. Use on record: Cultural/Recreational Uses (Stadium or Arena). Declared construction value: $80,200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03068/2026-12-26/new</id>
+    <title>New: 3080 GRAVELEY STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03068"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Sep 11, 2026. Use on record: Dwelling Uses (Duplex). The city's description says 2 storeys. Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03382/2026-12-26/new</id>
+    <title>New: 2546 ETON STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03382"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 13, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $716,500.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03383/2026-12-26/new</id>
+    <title>New: 2546 ETON STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03383"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Oct 13, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03590/2026-12-26/new</id>
+    <title>New: 2748 E 6TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03590"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 24, 2026. Application numbered Oct 30, 2026. Use on record: Dwelling Uses (Duplex). Declared construction value: $750,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03591/2026-12-26/new</id>
+    <title>New: 2748 E 6TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03591"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 24, 2026. Application numbered Oct 30, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01188/2026-12-18/new</id>
+    <title>New: 2468 ETON STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-01188"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 18, 2026. Application numbered Apr 13, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. The city's description says 2 dwelling units. Declared construction value: $800,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01189/2026-12-18/new</id>
+    <title>New: 2466 ETON STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-01189"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 18, 2026. Application numbered Apr 13, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 1 dwelling unit. Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03628/2026-12-16/new</id>
+    <title>New: 2964 E 4TH AVENUE</title>
+    <updated>2026-12-16T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03628"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 16, 2026. Application numbered Nov 3, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00629/2026-12-15/new</id>
+    <title>New: 2280 PENTICTON STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-00629"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 15, 2026. Application numbered Feb 24, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $734,036.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00630/2026-12-15/new</id>
+    <title>New: 2278 PENTICTON STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-00630"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 15, 2026. Application numbered Feb 24, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-00638/2026-12-15/new</id>
+    <title>New: 2879 VENABLES STREET</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-00638"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 15, 2026. Application numbered Feb 25, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. The city's description says 3 dwelling units. Declared construction value: $1,200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03699/2026-12-14/new</id>
+    <title>New: 620 CASSIAR STREET #3</title>
+    <updated>2026-12-14T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03699"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 14, 2026. Application numbered Nov 9, 2026. Use on record: Dwelling Uses (Laneway House). The city's description says 2 storeys. Declared construction value: $427,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01371/2026-12-11/new</id>
+    <title>New: 3608 E PENDER STREET</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-01371"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 11, 2026. Application numbered Apr 24, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units. Declared construction value: $930,200.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01372/2026-12-11/new</id>
+    <title>New: 508 KOOTENAY STREET</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-01372"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 11, 2026. Application numbered Apr 24, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 1 dwelling unit. Declared construction value: $350,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-00631/2026-12-09/new</id>
+    <title>New: 2280 PENTICTON STREET</title>
+    <updated>2026-12-09T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-00631"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 9, 2026. Application numbered Feb 24, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03467/2026-12-08/new</id>
+    <title>New: 2741 VENABLES STREET</title>
+    <updated>2026-12-08T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-03467"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 8, 2026. Application numbered Oct 20, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). Declared construction value: $8,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03220/2026-12-04/new</id>
+    <title>New: 2583 E HASTINGS STREET</title>
+    <updated>2026-12-04T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-03220"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 4, 2026. Application numbered Sep 22, 2026. Use on record: Retail Uses (Grocery or Drug Store). Declared construction value: $4,500,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-04689/2026-12-01/new</id>
+    <title>New: 3561 ADANAC STREET</title>
+    <updated>2026-12-01T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2025-04689"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 1, 2026. Application numbered Nov 6, 2025. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 3 dwelling units. Declared construction value: $1,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01017/2026-11-30/new</id>
+    <title>New: 3333 BRIDGEWAY</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-01017"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 30, 2026. Application numbered Mar 26, 2026. Use on record: Office Uses, Transportation and Storage Uses (General Office, Mini-storage Warehouse). Declared construction value: $200,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02381/2026-11-27/new</id>
+    <title>New: 2621 KITCHENER STREET</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-02381"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 27, 2026. Application numbered Jul 15, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02382/2026-11-27/new</id>
+    <title>New: 2619 KITCHENER STREET</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-02382"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 27, 2026. Application numbered Jul 15, 2026. Use on record: Dwelling Uses (Multiple Dwelling). Declared construction value: $400,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02383/2026-11-27/new</id>
+    <title>New: 2621 KITCHENER STREET</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=DB-2026-02383"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Nov 27, 2026. Application numbered Jul 15, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01448/2026-11-25/new</id>
+    <title>New: 2597 E 4TH AVENUE</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-01448"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 25, 2026. Application numbered May 1, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 3 storeys. The city's description says 2 dwelling units. Declared construction value: $899,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01449/2026-11-25/new</id>
+    <title>New: 2595 E 4TH AVENUE</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-01449"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 25, 2026. Application numbered May 1, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. The city's description says 2 dwelling units. Declared construction value: $649,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02204/2026-11-24/new</id>
+    <title>New: 2956 E 3RD AVENUE</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-02204"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 24, 2026. Application numbered Jul 2, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. Declared construction value: $900,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02205/2026-11-24/new</id>
+    <title>New: 2958 E 3RD AVENUE</title>
+    <updated>2026-11-24T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=hastings-sunrise&amp;r=BP-2026-02205"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 24, 2026. Application numbered Jul 2, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 storeys. Declared construction value: $350,000.</summary>
+  </entry>
+</feed>

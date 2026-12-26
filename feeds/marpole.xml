@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Marpole</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/marpole.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/marpole.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2021-06340/2026-12-26/new</id>
+    <title>New: 989 W 67TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2021-06340"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Dec 22, 2025. Application numbered Dec 1, 2021. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 9 storeys. Declared construction value: $27,650,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2021-06347/2026-12-26/new</id>
+    <title>New: 1325 W 70TH AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2021-06347"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Aug 22, 2025. Application numbered Dec 2, 2021. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 6 storeys. The city's description says 67 dwelling units. Declared construction value: $16,563,222.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2021-06825/2026-12-26/new</id>
+    <title>New: 7576 GRANVILLE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2021-06825"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Feb 24, 2026. Application numbered Nov 24, 2021. Use on record: Dwelling Uses, Parking Uses (Multiple Dwelling, Parking Garage). The city's description says 3 storeys. Declared construction value: $8,006,600.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-01491/2026-12-26/new</id>
+    <title>New: 7780 OAK STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2023-01491"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Jul 31, 2026. Application numbered May 3, 2023. Use on record: Cultural/Recreational Uses, Institutional Uses, Parking Uses (Child Day Care Facility, Parking Garage, Community Ctr./Neighbourhood House). Declared construction value: $71,500,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-01383/2026-12-25/new</id>
+    <title>New: 8765 ASH STREET</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-01383"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Apr 27, 2026. Use on record: Institutional Uses (Child Day Care Facility). Declared construction value: $2,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2025-03920/2026-12-18/new</id>
+    <title>New: 1700 W 75TH AVENUE</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2025-03920"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Sep 4, 2025. Use on record: Institutional Uses (Child Day Care Facility). Declared construction value: $100,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-04038/2026-12-17/new</id>
+    <title>New: 8188 MANITOBA STREET #414</title>
+    <updated>2026-12-17T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-04038"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 17, 2026. Application numbered Dec 9, 2026. Use on record: Manufacturing Uses (Elect Products or Appliances Mfg). Declared construction value: $3,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02900/2026-12-15/new</id>
+    <title>New: 1469 W 59TH AVENUE</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-02900"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 15, 2026. Application numbered Aug 27, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). Declared construction value: $300,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:CV-26-SW-MARINE-DRIVE/2026-12-15/new</id>
+    <title>New: Miscellaneous Amendments Concerning CD-1 (475) By-law No. 9763 for 26 Southwest Marine Drive</title>
+    <updated>2026-12-15T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=CV-26-SW-MARINE-DRIVE"/>
+    <category term="council"/>
+    <summary>Zoning item, referred to a public hearing. Council voted on a referral report for this item on Dec 15, 2026. No vote at a public hearing is on record for it yet. 1 recorded vote in the last two years. Placed at the nearest civic number the city lists on that street.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03715/2026-12-11/new</id>
+    <title>New: 655 W KENT AVENUE NORTH</title>
+    <updated>2026-12-11T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-03715"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 11, 2026. Application numbered Nov 12, 2026. Use on record: Manufacturing Uses (Machinery or Equipment Mfg). Declared construction value: $250,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03471/2026-12-10/new</id>
+    <title>New: 709 SW MARINE DRIVE</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-03471"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Dec 10, 2026. Application numbered Oct 21, 2026. Use on record: Retail Uses (Gasoline Station - Split Island). Declared construction value: $250,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03514/2026-11-30/new</id>
+    <title>New: 8188 MANITOBA STREET #425</title>
+    <updated>2026-11-30T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-03514"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 30, 2026. Application numbered Oct 23, 2026. Use on record: Transportation and Storage Uses (Packaging Plant). Declared construction value: $6,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02467/2026-11-27/new</id>
+    <title>New: 127 W 63RD AVENUE</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-02467"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 27, 2026. Application numbered Jul 22, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $785,690.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-02468/2026-11-27/new</id>
+    <title>New: 129 W 63RD AVENUE</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-02468"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Nov 27, 2026. Application numbered Jul 22, 2026. Use on record: Dwelling Uses (Multiple Dwelling). The city's description says 2 dwelling units. Declared construction value: $600,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02469/2026-11-27/new</id>
+    <title>New: 133 W 63RD AVENUE</title>
+    <updated>2026-11-27T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=DB-2026-02469"/>
+    <category term="demolition"/>
+    <summary>Permit issued to demolish or deconstruct a building. Issued Nov 27, 2026. Application numbered Jul 22, 2026. Use on record: Dwelling Uses (Single Detached House). Declared construction value: $40,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03103/2026-11-26/new</id>
+    <title>New: 638 SW MARINE DRIVE</title>
+    <updated>2026-11-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=marpole&amp;r=BP-2026-03103"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 26, 2026. Application numbered Sep 11, 2026. Use on record: Institutional Uses (Child Day Care Facility). Declared construction value: $600,000.</summary>
+  </entry>
+</feed>

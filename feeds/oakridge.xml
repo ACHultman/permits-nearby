@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Permits Nearby: Oakridge</title>
+  <subtitle>Building permits issued and council zoning votes recorded, from City of Vancouver open data. Not a City of Vancouver service.</subtitle>
+  <id>https://achultman.github.io/permits-nearby/data/feeds/oakridge.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://achultman.github.io/permits-nearby/data/feeds/oakridge.xml"/>
+  <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/"/>
+  <updated>2026-12-26T18:52:13.067Z</updated>
+  <author><name>permits-nearby</name></author>
+  <rights>Contains information licensed under the Open Government Licence – Vancouver.</rights>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2023-04686/2026-12-26/new</id>
+    <title>New: 5850 GRANVILLE STREET</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2023-04686"/>
+    <category term="other-permit"/>
+    <summary>Permit issued for salvage and abatement. Issued Jan 15, 2025. Application numbered Dec 22, 2023. Use on record: Dwelling Uses (Single Detached House w/Sec Suite).</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2024-01676/2026-12-26/new</id>
+    <title>New: 1025 W 42ND AVENUE</title>
+    <updated>2026-12-26T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2024-01676"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Apr 24, 2025. Application numbered May 9, 2024. Use on record: Dwelling Uses, Parking Uses, Retail Uses (Parking Garage, Dwelling Unit, Not Applicable). The city's description says 361 dwelling units. Declared construction value: $111,993,200.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2022-02531/2026-12-25/new</id>
+    <title>New: 658 W 41ST AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2022-02531"/>
+    <category term="new"/>
+    <summary>Permit issued for a new building. Issued Feb 20, 2025. Application numbered May 16, 2022. Use on record: Office Uses, Retail Uses (General Office, Retail Store). The city's description says 11 storeys. Declared construction value: $67,000,200.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03294/2026-12-25/new</id>
+    <title>New: 650 W 41ST AVENUE</title>
+    <updated>2026-12-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2026-03294"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 23, 2026. Application numbered Oct 1, 2026. Use on record: Retail Uses (Retail Store). Declared construction value: $2,000,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03371/2026-12-18/new</id>
+    <title>New: 157 W 49TH AVENUE</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2026-03371"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Oct 9, 2026. Use on record: Office Uses (Health Care Office). Declared construction value: $175,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03796/2026-12-18/new</id>
+    <title>New: 650 W 41ST AVENUE</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2026-03796"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Nov 19, 2026. Use on record: Retail Uses (Retail Store). Declared construction value: $450,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-03468/2026-12-18/new</id>
+    <title>New: 6748 ASH STREET</title>
+    <updated>2026-12-18T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=DB-2026-03468"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 18, 2026. Application numbered Oct 20, 2026. Use on record: Dwelling Uses (Single Detached House w/Sec Suite). Declared construction value: $18,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:BP-2026-03905/2026-12-10/new</id>
+    <title>New: 5750 CAMBIE STREET</title>
+    <updated>2026-12-10T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=BP-2026-03905"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Dec 10, 2026. Application numbered Nov 27, 2026. Use on record: Office Uses (General Office). Declared construction value: $80,000.</summary>
+  </entry>
+  <entry>
+    <id>tag:achultman.github.io,2026:DB-2026-02031/2026-11-25/new</id>
+    <title>New: 1339 W 53RD AVENUE #3</title>
+    <updated>2026-11-25T20:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://achultman.github.io/permits-nearby/#a=oakridge&amp;r=DB-2026-02031"/>
+    <category term="alteration"/>
+    <summary>Permit issued for an addition or alteration. Issued Nov 25, 2026. Application numbered Jun 17, 2026. Use on record: Dwelling Uses (Laneway House). Declared construction value: $85,000.</summary>
+  </entry>
+</feed>
