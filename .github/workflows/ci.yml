@@ -91,7 +91,7 @@ jobs:
       - run: echo "PERMITS_NEARBY_DATA_URL=$GITHUB_WORKSPACE/build/data-fixtures" >> "$GITHUB_ENV"
       # The reviewer is pinned to a release tag so its rules hold still.
       # Dependabot proposes the next one.
-      - uses: ACHultman/mcp-pedant@v0.2.0
+      - uses: ACHultman/mcp-pedant@v0.3.0
         with:
           target: node dist/index.js
           fail-on: low
